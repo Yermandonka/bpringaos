@@ -2673,5 +2673,14 @@
     "name": "Rosario Open 2026"
    }
   ]
+ },
+ {
+  "base": "https://tdt2026.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "tdt2026",
+    "name": "Torneo de Debate Trener 2026"
+   }
+  ]
  }
 ]

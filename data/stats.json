@@ -1,6 +1,6 @@
 {
  "generated": true,
- "n_tournaments_scanned": 358,
+ "n_tournaments_scanned": 359,
  "n_people": 103,
  "tournaments_scanned": [
   {
@@ -1562,6 +1562,13 @@
    "slug": "tdt2025",
    "base": "https://tdt2025.calicotab.com",
    "date": "2025-04-25",
+   "online": false
+  },
+  {
+   "name": "Torneo de Debate Trener 2026",
+   "slug": "tdt2026",
+   "base": "https://tdt2026.calicotab.com",
+   "date": "2026-01-01",
    "online": false
   },
   {
