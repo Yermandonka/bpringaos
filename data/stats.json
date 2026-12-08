@@ -1,6 +1,6 @@
 {
  "generated": true,
- "n_tournaments_scanned": 359,
+ "n_tournaments_scanned": 361,
  "n_people": 103,
  "tournaments_scanned": [
   {
@@ -2115,6 +2115,20 @@
    "slug": "tubi2025",
    "base": "https://tubi2025.calicotab.com",
    "date": "2025-12-11",
+   "online": false
+  },
+  {
+   "name": "Masters TUBI 2026",
+   "slug": "masters",
+   "base": "https://tubi2026.calicotab.com",
+   "date": "2026-01-01",
+   "online": false
+  },
+  {
+   "name": "Torneo Ucevista de BP Interuniversitario",
+   "slug": "open",
+   "base": "https://tubi2026.calicotab.com",
+   "date": "2026-01-01",
    "online": false
   },
   {

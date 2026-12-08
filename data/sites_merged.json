@@ -2682,5 +2682,18 @@
     "name": "Torneo de Debate Trener 2026"
    }
   ]
+ },
+ {
+  "base": "https://tubi2026.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "masters",
+    "name": "Masters TUBI 2026"
+   },
+   {
+    "slug": "open",
+    "name": "Torneo Ucevista de BP Interuniversitario"
+   }
+  ]
  }
 ]
