@@ -17686,8 +17686,8 @@
      "tname": "XIV BP Interpoli",
      "date": "2026-10-16",
      "novice": false,
-     "reached": "Semifinal",
-     "champion": false
+     "reached": "Final",
+     "champion": true
     },
     {
      "t": "xibpuam__xibpuam",
@@ -45867,7 +45867,7 @@
      "tname": "XIV BP Interpoli",
      "date": "2026-10-16",
      "novice": false,
-     "reached": "Semifinal",
+     "reached": "Final",
      "champion": false
     },
     {
@@ -129955,8 +129955,8 @@
      "tname": "XIV BP Interpoli",
      "date": "2026-10-16",
      "novice": false,
-     "reached": "Semifinal",
-     "champion": false
+     "reached": "Final",
+     "champion": true
     },
     {
      "t": "bpeliasahuja2026__bpeliasahuja2026",
