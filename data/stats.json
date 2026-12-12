@@ -2128,7 +2128,7 @@
    "name": "Torneo Ucevista de BP Interuniversitario",
    "slug": "open",
    "base": "https://tubi2026.calicotab.com",
-   "date": "2026-01-01",
+   "date": "2026-12-11",
    "online": false
   },
   {
@@ -44251,8 +44251,8 @@
    "n_rounds": 22,
    "n_elim_rounds": 0,
    "last_date": "2026-06-12",
-   "n_tournaments_6m": 1,
-   "n_rounds_6m": 5,
+   "n_tournaments_6m": 0,
+   "n_rounds_6m": 0,
    "breaks": [
     {
      "t": "ivbpaduz__ivbpaduz",
@@ -51619,8 +51619,8 @@
    "n_rounds": 255,
    "n_elim_rounds": 0,
    "last_date": "2026-10-23",
-   "n_tournaments_6m": 4,
-   "n_rounds_6m": 23,
+   "n_tournaments_6m": 3,
+   "n_rounds_6m": 18,
    "breaks": [
     {
      "t": "sodech__top2023",
@@ -65776,8 +65776,8 @@
    "n_rounds": 78,
    "n_elim_rounds": 0,
    "last_date": "2026-10-23",
-   "n_tournaments_6m": 3,
-   "n_rounds_6m": 17,
+   "n_tournaments_6m": 2,
+   "n_rounds_6m": 12,
    "breaks": [
     {
      "t": "bpuam2023__bpuam2023",
@@ -78517,8 +78517,8 @@
    "n_rounds": 122,
    "n_elim_rounds": 0,
    "last_date": "2026-06-12",
-   "n_tournaments_6m": 1,
-   "n_rounds_6m": 5,
+   "n_tournaments_6m": 0,
+   "n_rounds_6m": 0,
    "breaks": [
     {
      "t": "bpuam2023__bpuam2023",
@@ -82343,8 +82343,8 @@
    "n_rounds": 156,
    "n_elim_rounds": 0,
    "last_date": "2026-06-12",
-   "n_tournaments_6m": 1,
-   "n_rounds_6m": 5,
+   "n_tournaments_6m": 0,
+   "n_rounds_6m": 0,
    "breaks": [
     {
      "t": "ivbpeliasahuja__ivbpeliasahuja",
@@ -86689,8 +86689,8 @@
    "n_rounds": 57,
    "n_elim_rounds": 0,
    "last_date": "2026-11-13",
-   "n_tournaments_6m": 5,
-   "n_rounds_6m": 23,
+   "n_tournaments_6m": 4,
+   "n_rounds_6m": 20,
    "breaks": [
     {
      "t": "vbpsepi__vbpsepi",
