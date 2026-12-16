@@ -1,6 +1,6 @@
 {
  "generated": true,
- "n_tournaments_scanned": 361,
+ "n_tournaments_scanned": 362,
  "n_people": 103,
  "tournaments_scanned": [
   {
@@ -221,17 +221,17 @@
    "online": false
   },
   {
-   "name": "V Torneo BP La Regenta en la Universidad de Oviedo",
-   "slug": "VRegenta",
-   "base": "https://bpregenta.calicotab.com",
-   "date": "2024-02-24",
-   "online": false
-  },
-  {
    "name": "Discursos V Torneo BP La Regenta en la Universidad de Oviedo",
    "slug": "discursosbpregenta",
    "base": "https://bpregenta.calicotab.com",
    "date": null,
+   "online": false
+  },
+  {
+   "name": "V Torneo BP La Regenta en la Universidad de Oviedo",
+   "slug": "VRegenta",
+   "base": "https://bpregenta.calicotab.com",
+   "date": "2024-02-24",
    "online": false
   },
   {
@@ -403,18 +403,18 @@
    "online": true
   },
   {
-   "name": "CIMET virtual",
-   "slug": "CIMET",
-   "base": "https://cimet2021.calicotab.com",
-   "date": "2021-04-09",
-   "online": true
-  },
-  {
    "name": "CIMET MASTERS 2021",
    "slug": "cimet-masters2021",
    "base": "https://cimet2021.calicotab.com",
    "date": "2021-01-01",
    "online": false
+  },
+  {
+   "name": "CIMET virtual",
+   "slug": "CIMET",
+   "base": "https://cimet2021.calicotab.com",
+   "date": "2021-04-09",
+   "online": true
   },
   {
    "name": "Campeonato Interinstitucional Metropolitano de Debate 2024",
@@ -760,17 +760,17 @@
    "online": false
   },
   {
-   "name": "Campeonato Nacional de Debate Interuniversitario Discursos Perú 2025",
-   "slug": "CNDI2025discursos",
-   "base": "https://cndi2025.calicotab.com",
-   "date": "2025-01-01",
-   "online": false
-  },
-  {
    "name": "Campeonato Nacional de Debate Interuniversitario Perú 2025",
    "slug": "cndi2025",
    "base": "https://cndi2025.calicotab.com",
    "date": "2025-01-30",
+   "online": false
+  },
+  {
+   "name": "Campeonato Nacional de Debate Interuniversitario Discursos Perú 2025",
+   "slug": "CNDI2025discursos",
+   "base": "https://cndi2025.calicotab.com",
+   "date": "2025-01-01",
    "online": false
   },
   {
@@ -795,15 +795,15 @@
    "online": false
   },
   {
-   "name": "Masters Copa Occidente de Debate 2024",
-   "slug": "MastersCOD2024",
+   "name": "Copa Occidente de Debate 2024",
+   "slug": "cod2024",
    "base": "https://cod2024.calicotab.com",
    "date": "2024-01-01",
    "online": false
   },
   {
-   "name": "Copa Occidente de Debate 2024",
-   "slug": "cod2024",
+   "name": "Masters Copa Occidente de Debate 2024",
+   "slug": "MastersCOD2024",
    "base": "https://cod2024.calicotab.com",
    "date": "2024-01-01",
    "online": false
@@ -935,15 +935,15 @@
    "online": false
   },
   {
-   "name": "Torneo Nacional de debate Ecuador - Cuenca 2023",
-   "slug": "TNDE2023",
+   "name": "Torneo Nacional de Debate Ecuador - Cuenca 2023 Categoria Discursos",
+   "slug": "cuenca_discursos2023",
    "base": "https://cuenca2023.calicotab.com",
    "date": "2023-01-01",
    "online": false
   },
   {
-   "name": "Torneo Nacional de Debate Ecuador - Cuenca 2023 Categoria Discursos",
-   "slug": "cuenca_discursos2023",
+   "name": "Torneo Nacional de debate Ecuador - Cuenca 2023",
+   "slug": "TNDE2023",
    "base": "https://cuenca2023.calicotab.com",
    "date": "2023-01-01",
    "online": false
@@ -1010,6 +1010,13 @@
    "base": "https://espanadebate.calicotab.com",
    "date": "2023-02-16",
    "online": false
+  },
+  {
+   "name": "I BP NewGen",
+   "slug": "bpnewgen",
+   "base": "https://ibpnewgen.calicotab.com",
+   "date": "2026-12-12",
+   "online": true
   },
   {
    "name": "I Centro Oeste Debates",
@@ -1250,6 +1257,13 @@
    "online": false
   },
   {
+   "name": "Discursos Torneo Andino de Debate UASB-E 2024",
+   "slug": "discursosandino2024",
+   "base": "https://nacionaluasbecuador2024.calicotab.com",
+   "date": "2024-01-01",
+   "online": false
+  },
+  {
    "name": "Torneo Nacional de Debate Ecuatoriano UASB-E 2024 - Discursos",
    "slug": "DiscursosTNDE2024",
    "base": "https://nacionaluasbecuador2024.calicotab.com",
@@ -1259,13 +1273,6 @@
   {
    "name": "Torneo Nacional de Debate Ecuatoriano UASB-E 2024",
    "slug": "TNDE2024",
-   "base": "https://nacionaluasbecuador2024.calicotab.com",
-   "date": "2024-01-01",
-   "online": false
-  },
-  {
-   "name": "Discursos Torneo Andino de Debate UASB-E 2024",
-   "slug": "discursosandino2024",
    "base": "https://nacionaluasbecuador2024.calicotab.com",
    "date": "2024-01-01",
    "online": false
@@ -1705,17 +1712,17 @@
    "online": false
   },
   {
-   "name": "Torneo Metropolitano de Debate Masters 2023",
-   "slug": "tmdMasters2023",
-   "base": "https://tmd.calicotab.com",
-   "date": "2023-01-01",
-   "online": false
-  },
-  {
    "name": "Torneo Metropolitano de Debate 2022 Masters",
    "slug": "tmdmasters2022",
    "base": "https://tmd.calicotab.com",
    "date": "2022-01-01",
+   "online": false
+  },
+  {
+   "name": "Torneo Metropolitano de Debate Masters 2023",
+   "slug": "tmdMasters2023",
+   "base": "https://tmd.calicotab.com",
+   "date": "2023-01-01",
    "online": false
   },
   {
@@ -1873,15 +1880,15 @@
    "online": false
   },
   {
-   "name": "TODI Master 2026",
-   "slug": "MastersTODI2026",
+   "name": "Todi Discursos 2026",
+   "slug": "discursostodi2026",
    "base": "https://todi.calicotab.com",
    "date": "2026-01-01",
    "online": false
   },
   {
-   "name": "Todi Discursos 2026",
-   "slug": "discursostodi2026",
+   "name": "TODI Master 2026",
+   "slug": "MastersTODI2026",
    "base": "https://todi.calicotab.com",
    "date": "2026-01-01",
    "online": false
@@ -2188,17 +2195,17 @@
    "online": false
   },
   {
-   "name": "Uniandes IV 2025",
-   "slug": "UniandesIV2025",
-   "base": "https://uniandesiv.calicotab.com",
-   "date": "2025-03-28",
-   "online": false
-  },
-  {
    "name": "Uniandes IV",
    "slug": "uniandesiv2024",
    "base": "https://uniandesiv.calicotab.com",
    "date": "2024-02-16",
+   "online": false
+  },
+  {
+   "name": "Uniandes IV 2025",
+   "slug": "UniandesIV2025",
+   "base": "https://uniandesiv.calicotab.com",
+   "date": "2025-03-28",
    "online": false
   },
   {
@@ -2534,12 +2541,12 @@
  "people": {
   "german": {
    "display": "Germán Mendonça Costa-Frossard",
-   "n_tournaments": 12,
-   "n_rounds": 65,
+   "n_tournaments": 13,
+   "n_rounds": 70,
    "n_elim_rounds": 0,
-   "last_date": "2026-11-13",
-   "n_tournaments_6m": 4,
-   "n_rounds_6m": 22,
+   "last_date": "2026-12-12",
+   "n_tournaments_6m": 5,
+   "n_rounds_6m": 27,
    "breaks": [
     {
      "t": "aquinasroncalli2025__aquinasroncalli2025",
@@ -2669,6 +2676,13 @@
      "date": "2026-11-13",
      "online": false,
      "team": "UCM-COM AZUCAR MORENO"
+    },
+    {
+     "slug": "ibpnewgen__bpnewgen",
+     "name": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "team": "UCM-COM Yerman no se te entiende"
     }
    ],
    "rows": [
@@ -4166,11 +4180,126 @@
      "chair": "Adriana Rodríguez Alonso",
      "venue": "D24",
      "t_avg": 73.85
+    },
+    {
+     "t": "ibpnewgen__bpnewgen",
+     "tname": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "round": "Ronda 1",
+     "seq": 1,
+     "stage": "P",
+     "side": "og",
+     "points": 2,
+     "win": false,
+     "position": 1,
+     "score": 75.0,
+     "iron": false,
+     "room_rank": 6,
+     "motion": "EC implementaría el servicio civil obligatorio",
+     "topic": "religión",
+     "team": "UCM-COM Yerman no se te entiende",
+     "mate": "Juan Pablo Sánchez Barriga",
+     "chair": "🌖 Isabella Vásquez",
+     "venue": "Sala 1",
+     "t_avg": 75.35
+    },
+    {
+     "t": "ibpnewgen__bpnewgen",
+     "tname": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "round": "Ronda 2",
+     "seq": 2,
+     "stage": "P",
+     "side": "co",
+     "points": 0,
+     "win": false,
+     "position": 1,
+     "score": 69.0,
+     "iron": false,
+     "room_rank": 7,
+     "motion": "ECCQ el arte debería financiarse mediante mecenas y no mediante el Estado.",
+     "topic": "filosofía y ética",
+     "team": "UCM-COM Yerman no se te entiende",
+     "mate": "Juan Pablo Sánchez Barriga",
+     "chair": "Claudia Pérez Gómez🌙",
+     "venue": "Sala 1",
+     "t_avg": 75.35
+    },
+    {
+     "t": "ibpnewgen__bpnewgen",
+     "tname": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "round": "Ronda 3",
+     "seq": 3,
+     "stage": "P",
+     "side": "oo",
+     "points": 2,
+     "win": false,
+     "position": 1,
+     "score": 77.0,
+     "iron": false,
+     "room_rank": 4,
+     "motion": "EC preferiría vivir en una sociedad regida hegemónicamente por la versión ética del hedonismo en lugar de una sociedad regida hegemónicamente por la versión ética del estoicismo",
+     "topic": "psicología y salud mental",
+     "team": "UCM-COM Yerman no se te entiende",
+     "mate": "Juan Pablo Sánchez Barriga",
+     "chair": "🌘 Adriana Betancor",
+     "venue": "Sala 1",
+     "t_avg": 75.35
+    },
+    {
+     "t": "ibpnewgen__bpnewgen",
+     "tname": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "round": "Ronda 4",
+     "seq": 4,
+     "stage": "P",
+     "side": "cg",
+     "points": 0,
+     "win": false,
+     "position": 2,
+     "score": 58.0,
+     "iron": false,
+     "room_rank": 8,
+     "motion": "ECCQ está en los intereses de la población palestina el apoyo de la Lista Conjunta al gobierno de Eisenkot",
+     "topic": "política nacional",
+     "team": "UCM-COM Yerman no se te entiende",
+     "mate": "Juan Pablo Sánchez Barriga",
+     "chair": "🌒 Mario de la Hoz",
+     "venue": "Sala 1",
+     "t_avg": 75.35
+    },
+    {
+     "t": "ibpnewgen__bpnewgen",
+     "tname": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "round": "Ronda 5",
+     "seq": 5,
+     "stage": "P",
+     "side": "og",
+     "points": 2,
+     "win": false,
+     "position": 1,
+     "score": 75.0,
+     "iron": false,
+     "room_rank": 3,
+     "motion": "EC se opone a la narrativa de que la maternidad es intrínsecamente gratificante",
+     "topic": "otros",
+     "team": "UCM-COM Yerman no se te entiende",
+     "mate": "Juan Pablo Sánchez Barriga",
+     "chair": "🌘 Adriana Betancor",
+     "venue": "Sala 1",
+     "t_avg": 75.35
     }
    ],
    "elim_rows": [],
-   "avg_speaks": 72.45,
-   "stdev": 3.04,
+   "avg_speaks": 72.33,
+   "stdev": 3.49,
    "best": {
     "t": "torneodeotono2025__otono2025",
     "tname": "Torneo de Otoño 2025",
@@ -4195,70 +4324,70 @@
     "t_avg": 75.06
    },
    "worst": {
-    "t": "bpmendel__ivbpmendel",
-    "tname": "IV BP Mendel",
-    "date": "2025-03-21",
-    "online": false,
-    "round": "Ronda 3",
-    "seq": 3,
+    "t": "ibpnewgen__bpnewgen",
+    "tname": "I BP NewGen",
+    "date": "2026-12-12",
+    "online": true,
+    "round": "Ronda 4",
+    "seq": 4,
     "stage": "P",
-    "side": "oo",
-    "points": 3,
+    "side": "cg",
+    "points": 0,
     "win": false,
     "position": 2,
-    "score": 63.0,
+    "score": 58.0,
     "iron": false,
-    "room_rank": 2,
-    "motion": "EC intentaría convencer a su compañero de que le deje hacer un iron",
-    "topic": "rol / actor",
-    "team": "UCM-COM Lucky $trikers",
-    "mate": "Jorge Torres de la Hoz",
-    "chair": "Pau García",
-    "venue": "Sala 5",
-    "t_avg": 73.34
+    "room_rank": 8,
+    "motion": "ECCQ está en los intereses de la población palestina el apoyo de la Lista Conjunta al gobierno de Eisenkot",
+    "topic": "política nacional",
+    "team": "UCM-COM Yerman no se te entiende",
+    "mate": "Juan Pablo Sánchez Barriga",
+    "chair": "🌒 Mario de la Hoz",
+    "venue": "Sala 1",
+    "t_avg": 75.35
    },
-   "avg_points": 1.46,
+   "avg_points": 1.44,
    "results_dist": {
     "3": 16,
-    "2": 16,
+    "2": 19,
     "1": 15,
-    "0": 18
+    "0": 20
    },
    "pos1": {
-    "n": 32,
-    "avg": 71.97
+    "n": 36,
+    "avg": 72.19
    },
    "pos2": {
-    "n": 33,
-    "avg": 72.91
+    "n": 34,
+    "avg": 72.47
    },
    "sides": {
     "og": {
      "label": "Alta Gobierno",
-     "n": 16,
-     "avg_points": 1.56,
-     "avg_speaks": 72.56,
+     "n": 18,
+     "avg_points": 1.61,
+     "avg_speaks": 72.83,
      "firsts": 4
     },
     "oo": {
      "label": "Alta Oposición",
-     "n": 16,
-     "avg_points": 1.62,
-     "avg_speaks": 72.12,
+     "n": 17,
+     "avg_points": 1.65,
+     "avg_speaks": 72.41,
      "firsts": 4
     },
     "cg": {
      "label": "Baja Gobierno",
-     "n": 16,
-     "avg_points": 1.12,
-     "avg_speaks": 72.38,
+     "n": 17,
+     "avg_points": 1.06,
+     "avg_speaks": 71.53,
      "firsts": 2
     },
     "co": {
      "label": "Baja Oposición",
-     "n": 17,
-     "avg_points": 1.53,
-     "avg_speaks": 72.71,
+     "n": 18,
+     "avg_points": 1.44,
+     "avg_speaks": 72.5,
      "firsts": 6
     }
    },
@@ -4269,9 +4398,9 @@
      "avg_speaks": 70.0
     },
     "política nacional": {
-     "n": 14,
-     "avg_points": 1.07,
-     "avg_speaks": 73.71
+     "n": 15,
+     "avg_points": 1,
+     "avg_speaks": 72.67
     },
     "economía": {
      "n": 14,
@@ -4279,9 +4408,9 @@
      "avg_speaks": 72.36
     },
     "otros": {
-     "n": 7,
-     "avg_points": 1.43,
-     "avg_speaks": 71.71
+     "n": 8,
+     "avg_points": 1.5,
+     "avg_speaks": 72.12
     },
     "feminismo y género": {
      "n": 5,
@@ -4294,9 +4423,9 @@
      "avg_speaks": 72.67
     },
     "religión": {
-     "n": 4,
-     "avg_points": 1.25,
-     "avg_speaks": 73.0
+     "n": 5,
+     "avg_points": 1.4,
+     "avg_speaks": 73.4
     },
     "rol / actor": {
      "n": 4,
@@ -4304,9 +4433,9 @@
      "avg_speaks": 69.0
     },
     "psicología y salud mental": {
-     "n": 4,
-     "avg_points": 1.5,
-     "avg_speaks": 74.0
+     "n": 5,
+     "avg_points": 1.6,
+     "avg_speaks": 74.6
     },
     "relaciones internacionales": {
      "n": 1,
@@ -4319,9 +4448,9 @@
      "avg_speaks": 75.0
     },
     "filosofía y ética": {
-     "n": 6,
-     "avg_points": 0.83,
-     "avg_speaks": 71.5
+     "n": 7,
+     "avg_points": 0.71,
+     "avg_speaks": 71.14
     }
    },
    "evolution": [
@@ -4396,14 +4525,20 @@
      "tname": "XII BP URJC",
      "avg": 73.0,
      "n": 6
+    },
+    {
+     "date": "2026-12-12",
+     "tname": "I BP NewGen",
+     "avg": 70.8,
+     "n": 5
     }
    ],
    "mates": [
     {
      "name": "Juan Pablo Sánchez Barriga",
-     "n": 11,
-     "avg_points": 1.27,
-     "avg_speaks": 71.64
+     "n": 16,
+     "avg_points": 1.25,
+     "avg_speaks": 71.38
     },
     {
      "name": "Abdelah El Khamlichi",
@@ -4460,23 +4595,23 @@
      "avg_speaks": 76.0
     }
    ],
-   "vs_field": -1.36,
+   "vs_field": -1.59,
    "clutch": {
-    "avg_last_round": 72.33,
-    "delta": -0.12
+    "avg_last_round": 72.54,
+    "delta": 0.21
    },
    "streak_top2": 3,
    "env_online": {
-    "n": 5,
-    "avg_speaks": 76.0,
-    "avg_points": 1.8
+    "n": 10,
+    "avg_speaks": 73.4,
+    "avg_points": 1.5
    },
    "env_presencial": {
     "n": 60,
     "avg_speaks": 72.15,
     "avg_points": 1.43
    },
-   "avg_room_rank": 4.31,
+   "avg_room_rank": 4.4,
    "room_best_count": 7,
    "chairs": [
     [
@@ -11942,12 +12077,12 @@
   },
   "juan-pablo-sanchez-barriga": {
    "display": "Juan Pablo Sánchez Barriga",
-   "n_tournaments": 6,
-   "n_rounds": 34,
+   "n_tournaments": 7,
+   "n_rounds": 39,
    "n_elim_rounds": 0,
-   "last_date": "2026-11-13",
-   "n_tournaments_6m": 3,
-   "n_rounds_6m": 17,
+   "last_date": "2026-12-12",
+   "n_tournaments_6m": 4,
+   "n_rounds_6m": 22,
    "breaks": [
     {
      "t": "ivbpaduz__ivbpaduz",
@@ -12003,6 +12138,13 @@
      "date": "2026-11-13",
      "online": false,
      "team": "UCM-COM AZUCAR MORENO"
+    },
+    {
+     "slug": "ibpnewgen__bpnewgen",
+     "name": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "team": "UCM-COM Yerman no se te entiende"
     }
    ],
    "rows": [
@@ -12787,33 +12929,148 @@
      "chair": "Adriana Rodríguez Alonso",
      "venue": "D24",
      "t_avg": 73.85
+    },
+    {
+     "t": "ibpnewgen__bpnewgen",
+     "tname": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "round": "Ronda 1",
+     "seq": 1,
+     "stage": "P",
+     "side": "og",
+     "points": 2,
+     "win": false,
+     "position": 2,
+     "score": 77.0,
+     "iron": false,
+     "room_rank": 3,
+     "motion": "EC implementaría el servicio civil obligatorio",
+     "topic": "religión",
+     "team": "UCM-COM Yerman no se te entiende",
+     "mate": "Germán Mendonça Crossard",
+     "chair": "🌖 Isabella Vásquez",
+     "venue": "Sala 1",
+     "t_avg": 75.35
+    },
+    {
+     "t": "ibpnewgen__bpnewgen",
+     "tname": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "round": "Ronda 2",
+     "seq": 2,
+     "stage": "P",
+     "side": "co",
+     "points": 0,
+     "win": false,
+     "position": 2,
+     "score": 69.0,
+     "iron": false,
+     "room_rank": 7,
+     "motion": "ECCQ el arte debería financiarse mediante mecenas y no mediante el Estado.",
+     "topic": "filosofía y ética",
+     "team": "UCM-COM Yerman no se te entiende",
+     "mate": "Germán Mendonça Crossard",
+     "chair": "Claudia Pérez Gómez🌙",
+     "venue": "Sala 1",
+     "t_avg": 75.35
+    },
+    {
+     "t": "ibpnewgen__bpnewgen",
+     "tname": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "round": "Ronda 3",
+     "seq": 3,
+     "stage": "P",
+     "side": "oo",
+     "points": 2,
+     "win": false,
+     "position": 2,
+     "score": 78.0,
+     "iron": false,
+     "room_rank": 3,
+     "motion": "EC preferiría vivir en una sociedad regida hegemónicamente por la versión ética del hedonismo en lugar de una sociedad regida hegemónicamente por la versión ética del estoicismo",
+     "topic": "psicología y salud mental",
+     "team": "UCM-COM Yerman no se te entiende",
+     "mate": "Germán Mendonça Crossard",
+     "chair": "🌘 Adriana Betancor",
+     "venue": "Sala 1",
+     "t_avg": 75.35
+    },
+    {
+     "t": "ibpnewgen__bpnewgen",
+     "tname": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "round": "Ronda 4",
+     "seq": 4,
+     "stage": "P",
+     "side": "cg",
+     "points": 0,
+     "win": false,
+     "position": 1,
+     "score": 72.0,
+     "iron": false,
+     "room_rank": 7,
+     "motion": "ECCQ está en los intereses de la población palestina el apoyo de la Lista Conjunta al gobierno de Eisenkot",
+     "topic": "política nacional",
+     "team": "UCM-COM Yerman no se te entiende",
+     "mate": "Germán Mendonça Crossard",
+     "chair": "🌒 Mario de la Hoz",
+     "venue": "Sala 1",
+     "t_avg": 75.35
+    },
+    {
+     "t": "ibpnewgen__bpnewgen",
+     "tname": "I BP NewGen",
+     "date": "2026-12-12",
+     "online": true,
+     "round": "Ronda 5",
+     "seq": 5,
+     "stage": "P",
+     "side": "og",
+     "points": 2,
+     "win": false,
+     "position": 2,
+     "score": 76.0,
+     "iron": false,
+     "room_rank": 2,
+     "motion": "EC se opone a la narrativa de que la maternidad es intrínsecamente gratificante",
+     "topic": "otros",
+     "team": "UCM-COM Yerman no se te entiende",
+     "mate": "Germán Mendonça Crossard",
+     "chair": "🌘 Adriana Betancor",
+     "venue": "Sala 1",
+     "t_avg": 75.35
     }
    ],
    "elim_rows": [],
-   "avg_speaks": 71.26,
-   "stdev": 2.4,
+   "avg_speaks": 71.67,
+   "stdev": 2.76,
    "best": {
-    "t": "aquinassroncalli2026__aquinasronacalli2026",
-    "tname": "Torneo de Debate Aquinas-Roncalli 2026",
-    "date": "2026-02-07",
-    "online": false,
-    "round": "Ronda 1",
-    "seq": 1,
+    "t": "ibpnewgen__bpnewgen",
+    "tname": "I BP NewGen",
+    "date": "2026-12-12",
+    "online": true,
+    "round": "Ronda 3",
+    "seq": 3,
     "stage": "P",
-    "side": "cg",
-    "points": 3,
+    "side": "oo",
+    "points": 2,
     "win": false,
-    "position": 1,
-    "score": 76.0,
+    "position": 2,
+    "score": 78.0,
     "iron": false,
-    "room_rank": 2,
-    "motion": "Esta casa siendo Aquinas salvaría a la niña de la organización.",
-    "topic": "rol / actor",
-    "team": "UCM-COM Los Patosos",
-    "mate": "Ainhoa Pereiras Mosquera",
-    "chair": "Natalia de la Puente 🪩",
-    "venue": "2",
-    "t_avg": 70.4
+    "room_rank": 3,
+    "motion": "EC preferiría vivir en una sociedad regida hegemónicamente por la versión ética del hedonismo en lugar de una sociedad regida hegemónicamente por la versión ética del estoicismo",
+    "topic": "psicología y salud mental",
+    "team": "UCM-COM Yerman no se te entiende",
+    "mate": "Germán Mendonça Crossard",
+    "chair": "🌘 Adriana Betancor",
+    "venue": "Sala 1",
+    "t_avg": 75.35
    },
    "worst": {
     "t": "ivbpaduz__ivbpaduz",
@@ -12838,48 +13095,48 @@
     "venue": "Aula 03",
     "t_avg": 72.59
    },
-   "avg_points": 1.29,
+   "avg_points": 1.28,
    "results_dist": {
     "3": 6,
-    "2": 9,
+    "2": 12,
     "1": 8,
-    "0": 11
+    "0": 13
    },
    "pos1": {
-    "n": 22,
-    "avg": 71.09
+    "n": 23,
+    "avg": 71.13
    },
    "pos2": {
-    "n": 12,
-    "avg": 71.58
+    "n": 16,
+    "avg": 72.44
    },
    "sides": {
     "og": {
      "label": "Alta Gobierno",
-     "n": 10,
-     "avg_points": 1.7,
-     "avg_speaks": 72.1,
+     "n": 12,
+     "avg_points": 1.75,
+     "avg_speaks": 72.83,
      "firsts": 3
     },
     "oo": {
      "label": "Alta Oposición",
-     "n": 8,
-     "avg_points": 1,
-     "avg_speaks": 70.0,
+     "n": 9,
+     "avg_points": 1.11,
+     "avg_speaks": 70.89,
      "firsts": 1
     },
     "cg": {
      "label": "Baja Gobierno",
-     "n": 9,
-     "avg_points": 1.44,
-     "avg_speaks": 72.33,
+     "n": 10,
+     "avg_points": 1.3,
+     "avg_speaks": 72.3,
      "firsts": 2
     },
     "co": {
      "label": "Baja Oposición",
-     "n": 7,
-     "avg_points": 0.86,
-     "avg_speaks": 70.14,
+     "n": 8,
+     "avg_points": 0.75,
+     "avg_speaks": 70.0,
      "firsts": 0
     }
    },
@@ -12890,9 +13147,9 @@
      "avg_speaks": 73.0
     },
     "filosofía y ética": {
-     "n": 7,
-     "avg_points": 1.43,
-     "avg_speaks": 72.0
+     "n": 8,
+     "avg_points": 1.25,
+     "avg_speaks": 71.62
     },
     "relaciones internacionales": {
      "n": 3,
@@ -12910,14 +13167,14 @@
      "avg_speaks": 68.5
     },
     "religión": {
-     "n": 3,
-     "avg_points": 1.33,
-     "avg_speaks": 70.67
+     "n": 4,
+     "avg_points": 1.5,
+     "avg_speaks": 72.25
     },
     "psicología y salud mental": {
-     "n": 2,
-     "avg_points": 2.5,
-     "avg_speaks": 72.5
+     "n": 3,
+     "avg_points": 2.33,
+     "avg_speaks": 74.33
     },
     "ciencia y tecnología": {
      "n": 3,
@@ -12930,13 +13187,13 @@
      "avg_speaks": 72.0
     },
     "otros": {
-     "n": 2,
-     "avg_points": 1,
-     "avg_speaks": 73.5
+     "n": 3,
+     "avg_points": 1.33,
+     "avg_speaks": 74.33
     },
     "política nacional": {
-     "n": 1,
-     "avg_points": 2,
+     "n": 2,
+     "avg_points": 1,
      "avg_speaks": 72.0
     }
    },
@@ -12976,6 +13233,12 @@
      "tname": "XII BP URJC",
      "avg": 72.67,
      "n": 6
+    },
+    {
+     "date": "2026-12-12",
+     "tname": "I BP NewGen",
+     "avg": 74.4,
+     "n": 5
     }
    ],
    "mates": [
@@ -12996,25 +13259,31 @@
      "n": 6,
      "avg_points": 0.83,
      "avg_speaks": 70.83
+    },
+    {
+     "name": "Germán Mendonça Crossard",
+     "n": 5,
+     "avg_points": 1.2,
+     "avg_speaks": 74.4
     }
    ],
-   "vs_field": -1.89,
+   "vs_field": -1.77,
    "clutch": {
-    "avg_last_round": 70.67,
-    "delta": -0.59
+    "avg_last_round": 71.43,
+    "delta": -0.24
    },
    "streak_top2": 3,
    "env_online": {
-    "n": 0,
-    "avg_speaks": null,
-    "avg_points": null
+    "n": 5,
+    "avg_speaks": 74.4,
+    "avg_points": 1.2
    },
    "env_presencial": {
     "n": 34,
     "avg_speaks": 71.26,
     "avg_points": 1.29
    },
-   "avg_room_rank": 4.59,
+   "avg_room_rank": 4.56,
    "room_best_count": 2,
    "chairs": [
     [
