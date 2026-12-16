@@ -19,6 +19,10 @@ TARGETS = [
         "display": "Germán Mendonça Costa-Frossard",
         "required_any": [["mendon", "mendoc", "frossard", "frosard", "crossard", "costa-fro"]],
         "required_all": ["german"],
+        # oradores que el tab inscribió sin apellido: se asignan por su URL de la API
+        "speaker_urls": [
+            "https://precndmex26.calicotab.com/api/v1/tournaments/open/speakers/1517960",  # «Germán», con JP
+        ],
     },
     {
         "key": "lucia",
@@ -166,7 +170,7 @@ def pick_ballot(ballots):
 # series y palabras que delatan un torneo ONLINE del circuito hispano
 ONLINE_NAME = re.compile(
     r"virtual|online|on ?line|telematic|remoto|a distancia|"
-    r"craft|raptor|express|newgen|\bced\b|leon del sur|rosario open|cervantes|"
+    r"craft|raptor|express|newgen|pre nacional de mexico|\bced\b|leon del sur|rosario open|cervantes|"
     r"san agustin|estacional|invierno|otono|verano|primavera|"
     r"panhispan|iberoamerican|hispanoamerican|copa hispana")
 # marcadores físicos en nombres de sede → presencial seguro
@@ -252,7 +256,7 @@ def build(targets, tournaments):
         target_speaker_urls = {}  # url -> person key
         for surl, s in speakers.items():
             for t in targets:
-                if matches(t, s.get("name", "")):
+                if surl in t.get("speaker_urls", ()) or matches(t, s.get("name", "")):
                     target_speaker_urls[surl] = t["key"]
                     break
 
