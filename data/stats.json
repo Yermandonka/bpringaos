@@ -221,17 +221,17 @@
    "online": false
   },
   {
-   "name": "Discursos V Torneo BP La Regenta en la Universidad de Oviedo",
-   "slug": "discursosbpregenta",
-   "base": "https://bpregenta.calicotab.com",
-   "date": null,
-   "online": false
-  },
-  {
    "name": "V Torneo BP La Regenta en la Universidad de Oviedo",
    "slug": "VRegenta",
    "base": "https://bpregenta.calicotab.com",
    "date": "2024-02-24",
+   "online": false
+  },
+  {
+   "name": "Discursos V Torneo BP La Regenta en la Universidad de Oviedo",
+   "slug": "discursosbpregenta",
+   "base": "https://bpregenta.calicotab.com",
+   "date": null,
    "online": false
   },
   {
@@ -403,18 +403,18 @@
    "online": true
   },
   {
-   "name": "CIMET MASTERS 2021",
-   "slug": "cimet-masters2021",
-   "base": "https://cimet2021.calicotab.com",
-   "date": "2021-01-01",
-   "online": false
-  },
-  {
    "name": "CIMET virtual",
    "slug": "CIMET",
    "base": "https://cimet2021.calicotab.com",
    "date": "2021-04-09",
    "online": true
+  },
+  {
+   "name": "CIMET MASTERS 2021",
+   "slug": "cimet-masters2021",
+   "base": "https://cimet2021.calicotab.com",
+   "date": "2021-01-01",
+   "online": false
   },
   {
    "name": "Campeonato Interinstitucional Metropolitano de Debate 2024",
@@ -760,17 +760,17 @@
    "online": false
   },
   {
-   "name": "Campeonato Nacional de Debate Interuniversitario Perú 2025",
-   "slug": "cndi2025",
-   "base": "https://cndi2025.calicotab.com",
-   "date": "2025-01-30",
-   "online": false
-  },
-  {
    "name": "Campeonato Nacional de Debate Interuniversitario Discursos Perú 2025",
    "slug": "CNDI2025discursos",
    "base": "https://cndi2025.calicotab.com",
    "date": "2025-01-01",
+   "online": false
+  },
+  {
+   "name": "Campeonato Nacional de Debate Interuniversitario Perú 2025",
+   "slug": "cndi2025",
+   "base": "https://cndi2025.calicotab.com",
+   "date": "2025-01-30",
    "online": false
   },
   {
@@ -795,15 +795,15 @@
    "online": false
   },
   {
-   "name": "Copa Occidente de Debate 2024",
-   "slug": "cod2024",
+   "name": "Masters Copa Occidente de Debate 2024",
+   "slug": "MastersCOD2024",
    "base": "https://cod2024.calicotab.com",
    "date": "2024-01-01",
    "online": false
   },
   {
-   "name": "Masters Copa Occidente de Debate 2024",
-   "slug": "MastersCOD2024",
+   "name": "Copa Occidente de Debate 2024",
+   "slug": "cod2024",
    "base": "https://cod2024.calicotab.com",
    "date": "2024-01-01",
    "online": false
@@ -935,15 +935,15 @@
    "online": false
   },
   {
-   "name": "Torneo Nacional de Debate Ecuador - Cuenca 2023 Categoria Discursos",
-   "slug": "cuenca_discursos2023",
+   "name": "Torneo Nacional de debate Ecuador - Cuenca 2023",
+   "slug": "TNDE2023",
    "base": "https://cuenca2023.calicotab.com",
    "date": "2023-01-01",
    "online": false
   },
   {
-   "name": "Torneo Nacional de debate Ecuador - Cuenca 2023",
-   "slug": "TNDE2023",
+   "name": "Torneo Nacional de Debate Ecuador - Cuenca 2023 Categoria Discursos",
+   "slug": "cuenca_discursos2023",
    "base": "https://cuenca2023.calicotab.com",
    "date": "2023-01-01",
    "online": false
@@ -1257,13 +1257,6 @@
    "online": false
   },
   {
-   "name": "Discursos Torneo Andino de Debate UASB-E 2024",
-   "slug": "discursosandino2024",
-   "base": "https://nacionaluasbecuador2024.calicotab.com",
-   "date": "2024-01-01",
-   "online": false
-  },
-  {
    "name": "Torneo Nacional de Debate Ecuatoriano UASB-E 2024 - Discursos",
    "slug": "DiscursosTNDE2024",
    "base": "https://nacionaluasbecuador2024.calicotab.com",
@@ -1273,6 +1266,13 @@
   {
    "name": "Torneo Nacional de Debate Ecuatoriano UASB-E 2024",
    "slug": "TNDE2024",
+   "base": "https://nacionaluasbecuador2024.calicotab.com",
+   "date": "2024-01-01",
+   "online": false
+  },
+  {
+   "name": "Discursos Torneo Andino de Debate UASB-E 2024",
+   "slug": "discursosandino2024",
    "base": "https://nacionaluasbecuador2024.calicotab.com",
    "date": "2024-01-01",
    "online": false
@@ -1719,17 +1719,17 @@
    "online": false
   },
   {
-   "name": "Torneo Metropolitano de Debate 2022 Masters",
-   "slug": "tmdmasters2022",
-   "base": "https://tmd.calicotab.com",
-   "date": "2022-01-01",
-   "online": false
-  },
-  {
    "name": "Torneo Metropolitano de Debate Masters 2023",
    "slug": "tmdMasters2023",
    "base": "https://tmd.calicotab.com",
    "date": "2023-01-01",
+   "online": false
+  },
+  {
+   "name": "Torneo Metropolitano de Debate 2022 Masters",
+   "slug": "tmdmasters2022",
+   "base": "https://tmd.calicotab.com",
+   "date": "2022-01-01",
    "online": false
   },
   {
@@ -1887,15 +1887,15 @@
    "online": false
   },
   {
-   "name": "Todi Discursos 2026",
-   "slug": "discursostodi2026",
+   "name": "TODI Master 2026",
+   "slug": "MastersTODI2026",
    "base": "https://todi.calicotab.com",
    "date": "2026-01-01",
    "online": false
   },
   {
-   "name": "TODI Master 2026",
-   "slug": "MastersTODI2026",
+   "name": "Todi Discursos 2026",
+   "slug": "discursostodi2026",
    "base": "https://todi.calicotab.com",
    "date": "2026-01-01",
    "online": false
@@ -2202,17 +2202,17 @@
    "online": false
   },
   {
-   "name": "Uniandes IV",
-   "slug": "uniandesiv2024",
-   "base": "https://uniandesiv.calicotab.com",
-   "date": "2024-02-16",
-   "online": false
-  },
-  {
    "name": "Uniandes IV 2025",
    "slug": "UniandesIV2025",
    "base": "https://uniandesiv.calicotab.com",
    "date": "2025-03-28",
+   "online": false
+  },
+  {
+   "name": "Uniandes IV",
+   "slug": "uniandesiv2024",
+   "base": "https://uniandesiv.calicotab.com",
+   "date": "2024-02-16",
    "online": false
   },
   {
