@@ -455,5 +455,18 @@
     "name": "Torneo Ucevista de BP Interuniversitario"
    }
   ]
+ },
+ {
+  "base": "https://cmudecraftiii.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "open",
+    "name": "CMUDECRAFT x Torneo de Navidad 2026"
+   },
+   {
+    "slug": "discursos",
+    "name": "Categoría Discursos - CMUDECRAFT x Torneo de Navidad 2026"
+   }
+  ]
  }
 ]

@@ -1,6 +1,6 @@
 {
  "generated": true,
- "n_tournaments_scanned": 363,
+ "n_tournaments_scanned": 365,
  "n_people": 103,
  "tournaments_scanned": [
   {
@@ -589,6 +589,20 @@
    "slug": "open",
    "base": "https://cmudecraftii.calicotab.com",
    "date": "2026-01-09",
+   "online": true
+  },
+  {
+   "name": "Categoría Discursos - CMUDECRAFT x Torneo de Navidad 2026",
+   "slug": "discursos",
+   "base": "https://cmudecraftiii.calicotab.com",
+   "date": "2026-01-01",
+   "online": true
+  },
+  {
+   "name": "CMUDECRAFT x Torneo de Navidad 2026",
+   "slug": "open",
+   "base": "https://cmudecraftiii.calicotab.com",
+   "date": "2026-01-01",
    "online": true
   },
   {
