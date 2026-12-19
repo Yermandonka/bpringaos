@@ -1,5 +1,399 @@
 [
  {
+  "base": "https://vibpsalamanca.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "vibpsalamanca",
+    "name": "VI Torneo BP Salamanca"
+   }
+  ]
+ },
+ {
+  "base": "https://torneobpregenta.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "RegentaIV",
+    "name": "Torneo BP la Regenta IV"
+   }
+  ]
+ },
+ {
+  "base": "https://bpregenta.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "VRegenta",
+    "name": "V Torneo BP La Regenta en la Universidad de Oviedo"
+   },
+   {
+    "slug": "discursosbpregenta",
+    "name": "Discursos V Torneo BP La Regenta en la Universidad de Oviedo"
+   }
+  ]
+ },
+ {
+  "base": "https://ivbpeliasahuja.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "ivbpeliasahuja",
+    "name": "IV Torneo BP Elías Ahúja"
+   }
+  ]
+ },
+ {
+  "base": "https://viiieliasahuja.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "viiieliasahuja",
+    "name": "VIII TORNEO BP ELIAS AHUJA"
+   }
+  ]
+ },
+ {
+  "base": "https://ixbpuam.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "ixbpuam",
+    "name": "IX BP UAM"
+   }
+  ]
+ },
+ {
+  "base": "https://bpunedsegoviaretorika.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "bpuned2024",
+    "name": "BP UNED SEGOVIA-RETORIKA 2024"
+   }
+  ]
+ },
+ {
+  "base": "https://vigaduab.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "vigaduab",
+    "name": "VI BP GAD-UAB"
+   }
+  ]
+ },
+ {
+  "base": "https://cmude2024.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "open",
+    "name": "Campeonato Mundial Universitario de Debate en Español 2024"
+   },
+   {
+    "slug": "masters",
+    "name": "Competencia de Masters"
+   },
+   {
+    "slug": "discursos",
+    "name": "Discursos"
+   }
+  ]
+ },
+ {
+  "base": "https://cmude2026.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "open",
+    "name": "Campeonato Mundial Universitario de Debate en Español 2026"
+   },
+   {
+    "slug": "discursos",
+    "name": "Competencia de Discursos 2026"
+   },
+   {
+    "slug": "masters",
+    "name": "Competencia de Masters 2026"
+   }
+  ]
+ },
+ {
+  "base": "https://cmudecraft2024.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "cmudecraft2025",
+    "name": "Torneo de Debate CMUDE CRAFT 2025"
+   }
+  ]
+ },
+ {
+  "base": "https://cmudecraftii.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "open",
+    "name": "Torneo de Debate CMUDECraft v.2026"
+   },
+   {
+    "slug": "discursos",
+    "name": "CMUDECraft v.2026 - Discursos"
+   }
+  ]
+ },
+ {
+  "base": "https://tubi2023.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "tubiducv2023",
+    "name": "Torneo Ucevista de BP Interuniversitario 2023"
+   }
+  ]
+ },
+ {
+  "base": "https://tmd2021.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "tmd2021",
+    "name": "Torneo Metropolitano de Debate 2021"
+   }
+  ]
+ },
+ {
+  "base": "https://torneoandino.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "debate",
+    "name": "Torneo Andino de Debate"
+   },
+   {
+    "slug": "discursos",
+    "name": "Torneo Andino de Discursos"
+   }
+  ]
+ },
+ {
+  "base": "https://vitrd.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "vitrd-colegios",
+    "name": "Sexto Torneo Rosarista de Debate Colegios"
+   },
+   {
+    "slug": "vitrd-universidades",
+    "name": "Sexto Torneo Rosarista de Debate Universidades"
+   }
+  ]
+ },
+ {
+  "base": "https://viitrd.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "viitrduni",
+    "name": "VII Torneo Rosarista de Debate - Universidades 2023"
+   },
+   {
+    "slug": "viitrdcol",
+    "name": "VII Torneo Rosarista de Debate - Colegios 2023"
+   }
+  ]
+ },
+ {
+  "base": "https://tono2025.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "tono2025",
+    "name": "Torneo de Novates 2025"
+   },
+   {
+    "slug": "discursos",
+    "name": "Torneo de Novates - Discursos 2025"
+   }
+  ]
+ },
+ {
+  "base": "https://tonade.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "tonade_2022",
+    "name": "Torneo Nacional de Debate Escolar"
+   }
+  ]
+ },
+ {
+  "base": "https://torneodeinvierno2025.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "toin2025",
+    "name": "Torneo de Invierno 2025"
+   }
+  ]
+ },
+ {
+  "base": "https://cdc.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "CMUGA23",
+    "name": "CMUGA 2023 (Guatemala)"
+   }
+  ]
+ },
+ {
+  "base": "https://cocledebatingchampionship.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "cdc2024abierto",
+    "name": "Coclé Debating Championship 2024 (Panamá)"
+   },
+   {
+    "slug": "cdc2024discursos",
+    "name": "Coclé Debating Championship 2024 Discursos"
+   }
+  ]
+ },
+ {
+  "base": "https://copaandresbellopresencialv.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "vcabpresencial",
+    "name": "V Copa Andrés Bello Presencial (Venezuela)"
+   },
+   {
+    "slug": "cabpresencialvdiscursos",
+    "name": "Discursos Copa Andrés Bello Presencial V"
+   }
+  ]
+ },
+ {
+  "base": "https://copazedal.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "copazedal",
+    "name": "Copa ZEDAL"
+   }
+  ]
+ },
+ {
+  "base": "https://ivcopacat.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "ivcopacat",
+    "name": "IV Copa Catalunya"
+   }
+  ]
+ },
+ {
+  "base": "https://tadu.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "tadu2024",
+    "name": "Torneo Agustino de Debate Universitario"
+   }
+  ]
+ },
+ {
+  "base": "https://ucabdebate.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "vcab",
+    "name": "CAB Virtual V (Venezuela)"
+   }
+  ]
+ },
+ {
+  "base": "https://cimet2021.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "CIMET",
+    "name": "CIMET Virtual 2021"
+   },
+   {
+    "slug": "cimet-masters2021",
+    "name": "CIMET Masters 2021"
+   }
+  ]
+ },
+ {
+  "base": "https://tde2022.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "tde",
+    "name": "Torneo de Debate Externadista (Colombia)"
+   }
+  ]
+ },
+ {
+  "base": "https://tdu.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "tdu2026",
+    "name": "Torneo de Debate Uniandino 2026"
+   }
+  ]
+ },
+ {
+  "base": "https://tdu2024.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "TDU2024",
+    "name": "Torneo de Debate Uniandino 2024"
+   }
+  ]
+ },
+ {
+  "base": "https://tdu2025.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "tdu2025",
+    "name": "Torneo de Debate Uniandino 2025"
+   }
+  ]
+ },
+ {
+  "base": "https://tnde2022.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "tnde2022",
+    "name": "TNDE Escolar 2022"
+   }
+  ]
+ },
+ {
+  "base": "https://tnde2024.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "tnde2024",
+    "name": "Torneo de Debate Escolar 2024"
+   }
+  ]
+ },
+ {
+  "base": "https://cmude2023masters.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "cmudemasters2023",
+    "name": "CMUDE Masters Panamá 2023"
+   }
+  ]
+ },
+ {
+  "base": "https://cab3.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "cab3",
+    "name": "Copa Andrés Bello 2022"
+   }
+  ]
+ },
+ {
+  "base": "https://cmuga.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "ligainterna2026",
+    "name": "CMUGA Liga Interna 2026 (Guatemala)"
+   }
+  ]
+ },
+ {
+  "base": "https://ibpnewgen.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "bpnewgen",
+    "name": "I BP NewGen"
+   }
+  ]
+ },
+ {
   "base": "https://tndelpde.calicotab.com",
   "tournaments": [
    {
@@ -160,7 +554,7 @@
    },
    {
     "slug": "cab2023",
-    "name": "Copa Andrés Bello Presencial 2023"
+    "name": "Copa Andrés Bello 2023"
    }
   ]
  },
@@ -195,7 +589,7 @@
    },
    {
     "slug": "masterscmude22",
-    "name": "Competencia de Masters del Campeonato Mundial de Debate Universitario en Español 2022"
+    "name": "CMUDE 2022 Masters"
    }
   ]
  },
@@ -204,24 +598,7 @@
   "tournaments": [
    {
     "slug": "cmude2023",
-    "name": "Campeonato Mundial Universitario de Debate en Español - Panamá 2023"
-   }
-  ]
- },
- {
-  "base": "https://cmude2024.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "open",
-    "name": "Campeonato Mundial Universitario de Debate en Español 2024"
-   },
-   {
-    "slug": "masters",
-    "name": "Competencia de Masters"
-   },
-   {
-    "slug": "discursos",
-    "name": "Discursos"
+    "name": "CMUDE Panamá 2023"
    }
   ]
  },
@@ -230,54 +607,15 @@
   "tournaments": [
    {
     "slug": "open",
-    "name": "Campeonato Mundial Universitario de Debate en Español 2025"
+    "name": "CMUDE 2025"
    },
    {
     "slug": "masters",
-    "name": "Competencia de Masters 2025"
+    "name": "CMUDE 2025 Masters"
    },
    {
     "slug": "discursos",
-    "name": "Competencia de Discursos 2025"
-   }
-  ]
- },
- {
-  "base": "https://cmude2026.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "open",
-    "name": "Campeonato Mundial Universitario de Debate en Español 2026"
-   },
-   {
-    "slug": "discursos",
-    "name": "Competencia de Discursos 2026"
-   },
-   {
-    "slug": "masters",
-    "name": "Competencia de Masters 2026"
-   }
-  ]
- },
- {
-  "base": "https://cmudecraft2024.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "cmudecraft2025",
-    "name": "Torneo de Debate CMUDE CRAFT 2025"
-   }
-  ]
- },
- {
-  "base": "https://cmudecraftii.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "open",
-    "name": "Torneo de Debate CMUDECraft v.2026"
-   },
-   {
-    "slug": "discursos",
-    "name": "CMUDECraft v.2026 - Discursos"
+    "name": "CMUDE 2025 Discursos"
    }
   ]
  },
@@ -295,11 +633,11 @@
   "tournaments": [
    {
     "slug": "cnd2024",
-    "name": "Campeonato Nacional de Debate 2024"
+    "name": "CND México 2024"
    },
    {
     "slug": "cndmaster2024",
-    "name": "Campeonato Nacional de Debate Master 2024"
+    "name": "CND México Master 2024"
    },
    {
     "slug": "cnd2024discursos",
@@ -312,11 +650,11 @@
   "tournaments": [
    {
     "slug": "cndmx25",
-    "name": "Campeonato Nacional de Debate de México 2025"
+    "name": "CND México 2025"
    },
    {
     "slug": "cndmx25mas",
-    "name": "Campeonato Nacional de Debate de México 2025 - Masters"
+    "name": "CND México 2025 Masters"
    },
    {
     "slug": "cndmx25dis",
@@ -360,7 +698,7 @@
   "tournaments": [
    {
     "slug": "cnde2024",
-    "name": "Campeonato Nacional de Debate Escolar 2024"
+    "name": "CNDE Escolar México 2024"
    }
   ]
  },
@@ -387,7 +725,7 @@
   "tournaments": [
    {
     "slug": "CNDI2021",
-    "name": "Campeonato Nacional de Debate Interuniversitario 2021"
+    "name": "CNDI Perú 2021"
    }
   ]
  },
@@ -396,11 +734,11 @@
   "tournaments": [
    {
     "slug": "cndi2022",
-    "name": "Campeonato Nacional de Debate Interuniversitario Perú 2022"
+    "name": "CNDI Perú 2022"
    },
    {
     "slug": "cndimaster2022",
-    "name": "Campeonato Nacional de Debate Interuniversitario 2022 Master"
+    "name": "CNDI 2022 Master"
    },
    {
     "slug": "cndidiscursos2022",
@@ -413,7 +751,7 @@
   "tournaments": [
    {
     "slug": "cndiperu2023",
-    "name": "Campeonato Nacional de Debate Interuniversitario Perú 2023"
+    "name": "CNDI Perú 2023"
    },
    {
     "slug": "cndidiscursosperu2023",
@@ -421,7 +759,7 @@
    },
    {
     "slug": "cndeperu2023",
-    "name": "Campeonato Nacional de Debate Escolar Perú 2023"
+    "name": "CNDE Escolar Perú 2023"
    }
   ]
  },
@@ -430,7 +768,7 @@
   "tournaments": [
    {
     "slug": "cndi2025",
-    "name": "Campeonato Nacional de Debate Interuniversitario Perú 2025"
+    "name": "CNDI Perú 2025"
    },
    {
     "slug": "CNDI2025discursos",
@@ -447,7 +785,7 @@
    },
    {
     "slug": "MastersCOD2024",
-    "name": "Masters Copa Occidente de Debate 2024"
+    "name": "Masters COD 2024"
    }
   ]
  },
@@ -552,7 +890,7 @@
   "tournaments": [
    {
     "slug": "raptor",
-    "name": "COPA RAPTOR DE DEBATE"
+    "name": "Copa Raptor de Debate"
    }
   ]
  },
@@ -561,31 +899,31 @@
   "tournaments": [
    {
     "slug": "nacional22",
-    "name": "21/22 - Campeonato de España de Debate 2022"
+    "name": "Campeonato de España de Debate 2022"
    },
    {
     "slug": "regionalnorte22",
-    "name": "22/23 - Campeonato de España - Regional Norte 2022"
+    "name": "CdE Regional Norte 2022"
    },
    {
     "slug": "regionalsuroeste23",
-    "name": "22/23 - Campeonato de España - Regional Suroeste 2023"
+    "name": "CdE Regional Suroeste 2023"
    },
    {
     "slug": "regionalonline2023",
-    "name": "22/23 - Campeonato de España - Regional Online 2023"
+    "name": "CdE Regional Online 2023"
    },
    {
     "slug": "regionalsur24",
-    "name": "Campeonato de España - Regional Sur 2024"
+    "name": "CdE Regional Sur 2024"
    },
    {
     "slug": "nacional23",
-    "name": "22/23 - Campeonato de España de Debate 2023"
+    "name": "Campeonato de España de Debate 2023"
    },
    {
     "slug": "masters23",
-    "name": "22/23 - Campeonato de España - Masters 2023"
+    "name": "CdE Masters 2023"
    }
   ]
  },
@@ -635,24 +973,15 @@
   ]
  },
  {
-  "base": "https://ixbpuam.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "ixbpuam",
-    "name": "IX BP UAM"
-   }
-  ]
- },
- {
   "base": "https://ixtrd.calicotab.com",
   "tournaments": [
    {
     "slug": "ixtrdunis",
-    "name": "IX Torneo Rosarista de Debate 2025 Categoría Universidades"
+    "name": "IX TRD Universidades"
    },
    {
     "slug": "ixtrdcoles",
-    "name": "IX Torneo Rosarista de Debate 2025 Categoría Colegios"
+    "name": "IX TRD Colegios"
    },
    {
     "slug": "ixtrddisc",
@@ -678,7 +1007,7 @@
   "tournaments": [
    {
     "slug": "med2025",
-    "name": "Mundial Escolar de Debate en Español Chile 2025"
+    "name": "Mundial Escolar de Debate Chile 2025"
    }
   ]
  },
@@ -709,11 +1038,11 @@
   "tournaments": [
    {
     "slug": "MexicoDebate2021",
-    "name": "México Debate Categoría Menor 2021"
+    "name": "México Debate Menor 2021"
    },
    {
     "slug": "MexicoDebate2021Mayor",
-    "name": "Mexico Debate 2021 categoría mayor"
+    "name": "México Debate Mayor 2021"
    }
   ]
  },
@@ -744,7 +1073,7 @@
   "tournaments": [
    {
     "slug": "top2023",
-    "name": "Torneo Temático de la Cultura POP 2023"
+    "name": "Torneo Cultura POP 2023"
    },
    {
     "slug": "tech2023",
@@ -752,7 +1081,7 @@
    },
    {
     "slug": "touch2023",
-    "name": "Torneo Universitario Cayetano Heredia 2023"
+    "name": "TOUCH 2023"
    },
    {
     "slug": "tech2024",
@@ -760,19 +1089,19 @@
    },
    {
     "slug": "touch2024",
-    "name": "Torneo Universitario Cayetano Heredia 2024"
+    "name": "TOUCH 2024"
    },
    {
     "slug": "touch2025",
-    "name": "Torneo Universitario Cayetano Heredia 2025"
+    "name": "TOUCH 2025"
    },
    {
     "slug": "tech_open2025",
-    "name": "Torneo Escolar Cayetano Heredia - Categoria Open 2025"
+    "name": "TECH Open 2025"
    },
    {
     "slug": "tech_junior2025",
-    "name": "Torneo Escolar Cayetano Heredia - Categoria Junior 2025"
+    "name": "TECH Junior 2025"
    },
    {
     "slug": "tech_open2026",
@@ -820,7 +1149,7 @@
   "tournaments": [
    {
     "slug": "tdt23",
-    "name": "Torneo de debate Trener 2023"
+    "name": "Torneo Trener 2023"
    }
   ]
  },
@@ -838,7 +1167,7 @@
   "tournaments": [
    {
     "slug": "tdt2025",
-    "name": "Torneo de Debate Trener 2025"
+    "name": "Torneo Trener 2025"
    }
   ]
  },
@@ -847,7 +1176,7 @@
   "tournaments": [
    {
     "slug": "tlde2023",
-    "name": "Torneo Lasallista de Debate Escolar"
+    "name": "Torneo Lasallista Escolar 2023"
    }
   ]
  },
@@ -865,16 +1194,7 @@
   "tournaments": [
    {
     "slug": "tlde2025",
-    "name": "Torneo Lasallista de Debate Escolar 2025"
-   }
-  ]
- },
- {
-  "base": "https://tmd2021.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "tmd2021",
-    "name": "Torneo Metropolitano de Debate 2021"
+    "name": "Torneo Lasallista Escolar 2025"
    }
   ]
  },
@@ -883,11 +1203,11 @@
   "tournaments": [
    {
     "slug": "tmd2024",
-    "name": "Torneo Metropolitano de Debate 2024"
+    "name": "TMD 2024"
    },
    {
     "slug": "tmdmasters2024",
-    "name": "Torneo Metropolitano de Debate 2024 Categoría Masters"
+    "name": "TMD Masters 2024"
    }
   ]
  },
@@ -896,11 +1216,11 @@
   "tournaments": [
    {
     "slug": "_",
-    "name": "Torneo Metropolitano de Debate 2025"
+    "name": "TMD 2025"
    },
    {
     "slug": "tmdmasters2025",
-    "name": "Torneo Metropolitano de Debate 2025 Categoría Masters"
+    "name": "TMD Masters 2025"
    },
    {
     "slug": "discursosTMD2025",
@@ -913,19 +1233,19 @@
   "tournaments": [
    {
     "slug": "TMD2022",
-    "name": "Torneo Metropolitano de Debate 2022"
+    "name": "TMD 2022"
    },
    {
     "slug": "tmdmasters2022",
-    "name": "Torneo Metropolitano de Debate 2022 Masters"
+    "name": "TMD Masters 2022"
    },
    {
     "slug": "tmd2023",
-    "name": "Torneo Metropolitano de Debate 2023"
+    "name": "TMD 2023"
    },
    {
     "slug": "tmdMasters2023",
-    "name": "Torneo Metropolitano de Debate Masters 2023"
+    "name": "TMD Masters 2023"
    }
   ]
  },
@@ -934,7 +1254,7 @@
   "tournaments": [
    {
     "slug": "todi2021",
-    "name": "Torneo de Debate Interuniversitario 2021"
+    "name": "TODI Perú 2021"
    }
   ]
  },
@@ -943,11 +1263,11 @@
   "tournaments": [
    {
     "slug": "TODI2022",
-    "name": "Torneo Interuniversitario de Debate 2022"
+    "name": "TODI Perú 2022"
    },
    {
     "slug": "TODIMaster2022",
-    "name": "Torneo Interuniversitario de Debate Master 2022"
+    "name": "TODI Master 2022"
    }
   ]
  },
@@ -956,11 +1276,11 @@
   "tournaments": [
    {
     "slug": "todi2023",
-    "name": "Torneo de Debate Interuniversitario 2023"
+    "name": "TODI Perú 2023"
    },
    {
     "slug": "todimaster2023",
-    "name": "Torneo de Debate Interuniversitario - MASTER 2023"
+    "name": "TODI Master 2023"
    }
   ]
  },
@@ -969,11 +1289,11 @@
   "tournaments": [
    {
     "slug": "todi2024",
-    "name": "Torneo de Debate Interuniversitario 2024"
+    "name": "TODI Perú 2024"
    },
    {
     "slug": "todimasters2024",
-    "name": "Torneo de Debate Interuniversitario - MÁSTERS 2024"
+    "name": "TODI Masters 2024"
    }
   ]
  },
@@ -1008,7 +1328,7 @@
   "tournaments": [
    {
     "slug": "tonade2023",
-    "name": "Torneo Nacional de Debate Escolar 2023"
+    "name": "TONADE Chile 2023"
    }
   ]
  },
@@ -1017,11 +1337,11 @@
   "tournaments": [
    {
     "slug": "TONADE2024",
-    "name": "Torneo Nacional de Debate Escolar de Chile 2024 - Open"
+    "name": "TONADE Chile 2024 Open"
    },
    {
     "slug": "MastersTONADE2024",
-    "name": "Torneo Nacional de Debate Escolar de Chile 2024 - Masters"
+    "name": "TONADE Chile 2024 Masters"
    },
    {
     "slug": "DiscursosTONADE2024",
@@ -1035,15 +1355,6 @@
    {
     "slug": "tonade26",
     "name": "Torneo Nacional de Debate Escolar 2026"
-   }
-  ]
- },
- {
-  "base": "https://tonade.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "tonade_2022",
-    "name": "Torneo Nacional de Debate Escolar"
    }
   ]
  },
@@ -1070,19 +1381,6 @@
   ]
  },
  {
-  "base": "https://tono2025.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "tono2025",
-    "name": "Torneo de Novates 2025"
-   },
-   {
-    "slug": "discursos",
-    "name": "Torneo de Novates - Discursos 2025"
-   }
-  ]
- },
- {
   "base": "https://tono2026.calicotab.com",
   "tournaments": [
    {
@@ -1100,7 +1398,7 @@
   "tournaments": [
    {
     "slug": "top2025",
-    "name": "Torneo Temático de la Cultura Pop 2025"
+    "name": "Torneo Cultura Pop 2025"
    }
   ]
  },
@@ -1119,15 +1417,6 @@
    {
     "slug": "toin2024",
     "name": "Torneo de Invierno 2024"
-   }
-  ]
- },
- {
-  "base": "https://torneodeinvierno2025.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "toin2025",
-    "name": "Torneo de Invierno 2025"
    }
   ]
  },
@@ -1186,24 +1475,15 @@
   ]
  },
  {
-  "base": "https://tubi2023.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "tubiducv2023",
-    "name": "Torneo Ucevista de BP Interuniversitario 2023"
-   }
-  ]
- },
- {
   "base": "https://tubi2025.calicotab.com",
   "tournaments": [
    {
     "slug": "tubi2025",
-    "name": "Torneo Ucevista de BP Interuniversitario 2025"
+    "name": "TUBI 2025"
    },
    {
     "slug": "masters2025",
-    "name": "Torneo Ucevista de BP Interuniversitario Masters 2025"
+    "name": "TUBI Masters 2025"
    }
   ]
  },
@@ -1301,29 +1581,11 @@
   ]
  },
  {
-  "base": "https://vibpsalamanca.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "vibpsalamanca",
-    "name": "VI Torneo BP Salamanca"
-   }
-  ]
- },
- {
   "base": "https://vicopacatalunya.calicotab.com",
   "tournaments": [
    {
     "slug": "VIcopacatalunya",
     "name": "VI Copa Catalunya"
-   }
-  ]
- },
- {
-  "base": "https://vigaduab.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "vigaduab",
-    "name": "VI BP GAD-UAB"
    }
   ]
  },
@@ -1346,50 +1608,15 @@
   ]
  },
  {
-  "base": "https://viiieliasahuja.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "viiieliasahuja",
-    "name": "VIII TORNEO BP ELIAS AHUJA"
-   }
-  ]
- },
- {
   "base": "https://viiitrd.calicotab.com",
   "tournaments": [
    {
     "slug": "trd8uni",
-    "name": "Torneo Rosarista de Debate VIII 2024 - Categoría Universidades"
+    "name": "VIII TRD Universidades"
    },
    {
     "slug": "trd8col",
-    "name": "Torneo Rosarista de Debate VIII 2024 - Categoría Colegios"
-   }
-  ]
- },
- {
-  "base": "https://viitrd.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "viitrduni",
-    "name": "VII Torneo Rosarista de Debate - Universidades 2023"
-   },
-   {
-    "slug": "viitrdcol",
-    "name": "VII Torneo Rosarista de Debate - Colegios 2023"
-   }
-  ]
- },
- {
-  "base": "https://vitrd.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "vitrd-colegios",
-    "name": "Sexto Torneo Rosarista de Debate Colegios"
-   },
-   {
-    "slug": "vitrd-universidades",
-    "name": "Sexto Torneo Rosarista de Debate Universidades"
+    "name": "VIII TRD Colegios"
    }
   ]
  },
@@ -1425,7 +1652,7 @@
   "tournaments": [
    {
     "slug": "xitdam",
-    "name": "XI Torneo de Debate Académico de Málaga"
+    "name": "XI TDAM Málaga"
    },
    {
     "slug": "xiitdam2025",
@@ -1438,11 +1665,11 @@
   "tournaments": [
    {
     "slug": "xtrd26uni",
-    "name": "X Torneo Rosarista de Debate 2026 - Universidades"
+    "name": "X TRD Universidades"
    },
    {
     "slug": "xtrd26col",
-    "name": "X Torneo Rosarista de Debate 2026 - Colegios"
+    "name": "X TRD Colegios"
    }
   ]
  },
@@ -1487,19 +1714,6 @@
   ]
  },
  {
-  "base": "https://bpregenta.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "VRegenta",
-    "name": "V Torneo BP La Regenta en la Universidad de Oviedo"
-   },
-   {
-    "slug": "discursosbpregenta",
-    "name": "Discursos V Torneo BP La Regenta en la Universidad de Oviedo"
-   }
-  ]
- },
- {
   "base": "https://bpub.calicotab.com",
   "tournaments": [
    {
@@ -1523,24 +1737,6 @@
    {
     "slug": "IIBPUB",
     "name": "II BP Universitat de Barcelona"
-   }
-  ]
- },
- {
-  "base": "https://ivbpeliasahuja.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "ivbpeliasahuja",
-    "name": "IV Torneo BP Elías Ahúja"
-   }
-  ]
- },
- {
-  "base": "https://torneobpregenta.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "RegentaIV",
-    "name": "Torneo BP la Regenta IV"
    }
   ]
  },
@@ -1823,15 +2019,6 @@
    {
     "slug": "masters",
     "name": "Masters CIMET Presencial 2026"
-   }
-  ]
- },
- {
-  "base": "https://ibpnewgen.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "bpnewgen",
-    "name": "I BP NewGen"
    }
   ]
  },
@@ -2199,28 +2386,6 @@
   ]
  },
  {
-  "base": "https://bpunedsegoviaretorika.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "bpuned2024",
-    "name": "BP UNED SEGOVIA-RETORIKA 2024"
-   }
-  ]
- },
- {
-  "base": "https://torneoandino.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "debate",
-    "name": "Torneo Andino de Debate"
-   },
-   {
-    "slug": "discursos",
-    "name": "Torneo Andino de Discursos"
-   }
-  ]
- },
- {
   "base": "https://viiprecmudeuam.calicotab.com",
   "tournaments": [
    {
@@ -2235,171 +2400,6 @@
    {
     "slug": "open",
     "name": "Torneo Pre Nacional de México 2026"
-   }
-  ]
- },
- {
-  "base": "https://cdc.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "CMUGA23",
-    "name": "CMUGA 2023 (Guatemala)"
-   }
-  ]
- },
- {
-  "base": "https://cocledebatingchampionship.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "cdc2024abierto",
-    "name": "Coclé Debating Championship 2024 (Panamá)"
-   },
-   {
-    "slug": "cdc2024discursos",
-    "name": "Coclé Debating Championship 2024 Discursos"
-   }
-  ]
- },
- {
-  "base": "https://copaandresbellopresencialv.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "vcabpresencial",
-    "name": "V Copa Andrés Bello Presencial (Venezuela)"
-   },
-   {
-    "slug": "cabpresencialvdiscursos",
-    "name": "Discursos Copa Andrés Bello Presencial V"
-   }
-  ]
- },
- {
-  "base": "https://copazedal.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "copazedal",
-    "name": "Copa ZEDAL"
-   }
-  ]
- },
- {
-  "base": "https://ivcopacat.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "ivcopacat",
-    "name": "IV Copa Catalunya"
-   }
-  ]
- },
- {
-  "base": "https://tadu.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "tadu2024",
-    "name": "Torneo Agustino de Debate Universitario"
-   }
-  ]
- },
- {
-  "base": "https://ucabdebate.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "vcab",
-    "name": "CAB Virtual V (Venezuela)"
-   }
-  ]
- },
- {
-  "base": "https://cimet2021.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "CIMET",
-    "name": "CIMET Virtual 2021"
-   },
-   {
-    "slug": "cimet-masters2021",
-    "name": "CIMET Masters 2021"
-   }
-  ]
- },
- {
-  "base": "https://tde2022.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "tde",
-    "name": "Torneo de Debate Externadista (Colombia)"
-   }
-  ]
- },
- {
-  "base": "https://tdu.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "tdu2026",
-    "name": "Torneo de Debate Uniandino 2026"
-   }
-  ]
- },
- {
-  "base": "https://tdu2024.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "TDU2024",
-    "name": "Torneo de Debate Uniandino 2024"
-   }
-  ]
- },
- {
-  "base": "https://tdu2025.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "tdu2025",
-    "name": "Torneo de Debate Uniandino 2025"
-   }
-  ]
- },
- {
-  "base": "https://tnde2022.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "tnde2022",
-    "name": "TNDE Escolar 2022"
-   }
-  ]
- },
- {
-  "base": "https://tnde2024.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "tnde2024",
-    "name": "Torneo de Debate Escolar 2024"
-   }
-  ]
- },
- {
-  "base": "https://cmude2023masters.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "cmudemasters2023",
-    "name": "CMUDE Masters Panamá 2023"
-   }
-  ]
- },
- {
-  "base": "https://cab3.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "cab3",
-    "name": "Copa Andrés Bello 2022"
-   }
-  ]
- },
- {
-  "base": "https://cmuga.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "ligainterna2026",
-    "name": "CMUGA Liga Interna 2026 (Guatemala)"
    }
   ]
  },
