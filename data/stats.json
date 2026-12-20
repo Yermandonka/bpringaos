@@ -1,6 +1,6 @@
 {
  "generated": true,
- "n_tournaments_scanned": 365,
+ "n_tournaments_scanned": 366,
  "n_people": 103,
  "tournaments_scanned": [
   {
@@ -602,7 +602,7 @@
    "name": "CMUDECRAFT x Torneo de Navidad 2026",
    "slug": "open",
    "base": "https://cmudecraftiii.calicotab.com",
-   "date": "2026-01-01",
+   "date": "2026-12-19",
    "online": true
   },
   {
@@ -2514,6 +2514,13 @@
    "slug": "xiii_interpoli",
    "base": "https://xiiiinterpoli.calicotab.com",
    "date": "2025-10-17",
+   "online": false
+  },
+  {
+   "name": "XIII Torneo de Debate Académico de Málaga",
+   "slug": "xiiitdam",
+   "base": "https://xiiitdammalaga.calicotab.com",
+   "date": "2026-11-27",
    "online": false
   },
   {
@@ -4787,12 +4794,12 @@
   },
   "lucia": {
    "display": "Lucía Vadillo",
-   "n_tournaments": 10,
-   "n_rounds": 58,
+   "n_tournaments": 11,
+   "n_rounds": 64,
    "n_elim_rounds": 0,
-   "last_date": "2026-11-13",
-   "n_tournaments_6m": 2,
-   "n_rounds_6m": 12,
+   "last_date": "2026-11-27",
+   "n_tournaments_6m": 3,
+   "n_rounds_6m": 18,
    "breaks": [
     {
      "t": "iiibpmendel__mendel24",
@@ -4817,11 +4824,19 @@
      "novice": false,
      "reached": "Semifinal",
      "champion": false
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "novice": false,
+     "reached": "Semifinal",
+     "champion": false
     }
    ],
-   "n_breaks": 3,
+   "n_breaks": 4,
    "n_breaks_novice": 1,
-   "n_breaks_open": 2,
+   "n_breaks_open": 3,
    "tournaments": [
     {
      "slug": "iiibpmendel__mendel24",
@@ -4892,6 +4907,13 @@
      "date": "2026-11-13",
      "online": false,
      "team": "UCM-COM PARTIDO DEL AMOR"
+    },
+    {
+     "slug": "xiiitdammalaga__xiiitdam",
+     "name": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "team": "UCM-COM ligos"
     }
    ],
    "rows": [
@@ -6228,33 +6250,171 @@
      "chair": "Araceli Latorre Balsa",
      "venue": "D01",
      "t_avg": 73.85
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 1",
+     "seq": 1,
+     "stage": "P",
+     "side": "og",
+     "points": 3,
+     "win": false,
+     "position": 2,
+     "score": 77.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC implementaría el modelo inclusivo en lugar del modelo especial",
+     "topic": "educación",
+     "team": "UCM-COM ligos",
+     "mate": "Adrián González Sánchez de la Rosa",
+     "chair": "Mery \"Delaossa\" García 🌅",
+     "venue": "1.37 María Victoria Atencia",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 2",
+     "seq": 2,
+     "stage": "P",
+     "side": "cg",
+     "points": 3,
+     "win": false,
+     "position": 1,
+     "score": 79.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC, siendo Giants Gaming, priorizaría fuertemente la participación en videojuegos con modelo de franquicia en vez de modelos competitivos.",
+     "topic": "economía",
+     "team": "UCM-COM ligos",
+     "mate": "Adrián González Sánchez de la Rosa",
+     "chair": "Chelu",
+     "venue": "1.36 Isabel Oyarzábal",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 3",
+     "seq": 3,
+     "stage": "P",
+     "side": "oo",
+     "points": 0,
+     "win": false,
+     "position": 2,
+     "score": 78.0,
+     "iron": false,
+     "room_rank": 4,
+     "motion": "EC apoya la elección de Hernández de Cos por sobre Knot como presidente del BCE",
+     "topic": "rol / actor",
+     "team": "UCM-COM ligos",
+     "mate": "Adrián González Sánchez de la Rosa",
+     "chair": "Álvaro Mora Varela",
+     "venue": "0.01\tMaría Zambrano",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 4",
+     "seq": 4,
+     "stage": "P",
+     "side": "co",
+     "points": 3,
+     "win": false,
+     "position": 1,
+     "score": 77.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC se opone a la glorificación del turismo",
+     "topic": "otros",
+     "team": "UCM-COM ligos",
+     "mate": "Adrián González Sánchez de la Rosa",
+     "chair": "🧿Beatriz Tavares Rodríguez",
+     "venue": "0.09\tManuel Altolaguirre",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 5",
+     "seq": 5,
+     "stage": "P",
+     "side": "cg",
+     "points": 3,
+     "win": false,
+     "position": 1,
+     "score": 81.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC se opone a la política de Mano Dura en Colombia",
+     "topic": "economía",
+     "team": "UCM-COM ligos",
+     "mate": "Adrián González Sánchez de la Rosa",
+     "chair": "Andreu \"Please let me be PSOEd\" Garcia Raurell",
+     "venue": "0.06 Mercedes Formica",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 6",
+     "seq": 6,
+     "stage": "P",
+     "side": "co",
+     "points": 0,
+     "win": false,
+     "position": 1,
+     "score": 77.0,
+     "iron": false,
+     "room_rank": 8,
+     "motion": "EC lamenta el auge de la “conceptualización artística” en las artes visuales",
+     "topic": "religión",
+     "team": "UCM-COM ligos",
+     "mate": "Adrián González Sánchez de la Rosa",
+     "chair": "Álvaro Mora Varela",
+     "venue": "0.07\tVicente Espinel",
+     "t_avg": 73.88
     }
    ],
    "elim_rows": [],
-   "avg_speaks": 75.43,
-   "stdev": 2.33,
+   "avg_speaks": 75.69,
+   "stdev": 2.4,
    "best": {
-    "t": "xbpuam__xbpuam",
-    "tname": "X BP UAM",
-    "date": "2025-10-24",
+    "t": "xiiitdammalaga__xiiitdam",
+    "tname": "XIII Torneo de Debate Académico de Málaga",
+    "date": "2026-11-27",
     "online": false,
-    "round": "Ronda 4",
-    "seq": 4,
+    "round": "Ronda 5",
+    "seq": 5,
     "stage": "P",
-    "side": "og",
+    "side": "cg",
     "points": 3,
     "win": false,
-    "position": 2,
-    "score": 79.0,
+    "position": 1,
+    "score": 81.0,
     "iron": false,
     "room_rank": 1,
-    "motion": "EC nacionalizaría los procesos mineros del río Atrato.",
-    "topic": "política nacional",
-    "team": "UCM-COM LED 💡",
-    "mate": "Diego Gálvez López",
-    "chair": "Cristina Oñate",
-    "venue": "Sala 07",
-    "t_avg": 73.4
+    "motion": "EC se opone a la política de Mano Dura en Colombia",
+    "topic": "economía",
+    "team": "UCM-COM ligos",
+    "mate": "Adrián González Sánchez de la Rosa",
+    "chair": "Andreu \"Please let me be PSOEd\" Garcia Raurell",
+    "venue": "0.06 Mercedes Formica",
+    "t_avg": 73.88
    },
    "worst": {
     "t": "iiibpmendel__mendel24",
@@ -6279,49 +6439,49 @@
     "venue": "Sala 6 Planta 2",
     "t_avg": 73.76
    },
-   "avg_points": 1.66,
+   "avg_points": 1.69,
    "results_dist": {
-    "3": 15,
+    "3": 19,
     "2": 18,
     "1": 15,
-    "0": 10
+    "0": 12
    },
    "pos1": {
-    "n": 22,
-    "avg": 74.91
+    "n": 26,
+    "avg": 75.46
    },
    "pos2": {
-    "n": 36,
-    "avg": 75.75
+    "n": 38,
+    "avg": 75.84
    },
    "sides": {
     "og": {
      "label": "Alta Gobierno",
-     "n": 14,
-     "avg_points": 1.71,
-     "avg_speaks": 75.21,
-     "firsts": 3
+     "n": 15,
+     "avg_points": 1.8,
+     "avg_speaks": 75.33,
+     "firsts": 4
     },
     "oo": {
      "label": "Alta Oposición",
-     "n": 13,
-     "avg_points": 1.85,
-     "avg_speaks": 75.23,
+     "n": 14,
+     "avg_points": 1.71,
+     "avg_speaks": 75.43,
      "firsts": 4
     },
     "cg": {
      "label": "Baja Gobierno",
-     "n": 14,
-     "avg_points": 1.36,
-     "avg_speaks": 75.36,
-     "firsts": 2
+     "n": 16,
+     "avg_points": 1.56,
+     "avg_speaks": 75.94,
+     "firsts": 4
     },
     "co": {
      "label": "Baja Oposición",
-     "n": 17,
-     "avg_points": 1.71,
-     "avg_speaks": 75.82,
-     "firsts": 6
+     "n": 19,
+     "avg_points": 1.68,
+     "avg_speaks": 75.95,
+     "firsts": 7
     }
    },
    "topics": {
@@ -6341,14 +6501,14 @@
      "avg_speaks": 76.0
     },
     "religión": {
-     "n": 5,
-     "avg_points": 1.4,
-     "avg_speaks": 73.2
+     "n": 6,
+     "avg_points": 1.17,
+     "avg_speaks": 73.83
     },
     "economía": {
-     "n": 9,
-     "avg_points": 1.22,
-     "avg_speaks": 75.56
+     "n": 11,
+     "avg_points": 1.55,
+     "avg_speaks": 76.36
     },
     "medios y cultura": {
      "n": 4,
@@ -6356,14 +6516,14 @@
      "avg_speaks": 75.75
     },
     "rol / actor": {
-     "n": 4,
-     "avg_points": 1.75,
-     "avg_speaks": 75.25
+     "n": 5,
+     "avg_points": 1.4,
+     "avg_speaks": 75.8
     },
     "otros": {
-     "n": 6,
-     "avg_points": 1,
-     "avg_speaks": 74.67
+     "n": 7,
+     "avg_points": 1.29,
+     "avg_speaks": 75.0
     },
     "feminismo y género": {
      "n": 3,
@@ -6371,8 +6531,8 @@
      "avg_speaks": 74.33
     },
     "educación": {
-     "n": 2,
-     "avg_points": 2,
+     "n": 3,
+     "avg_points": 2.33,
      "avg_speaks": 77.0
     },
     "filosofía y ética": {
@@ -6446,6 +6606,12 @@
      "tname": "XII BP URJC",
      "avg": 74.67,
      "n": 6
+    },
+    {
+     "date": "2026-11-27",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "avg": 78.17,
+     "n": 6
     }
    ],
    "mates": [
@@ -6454,6 +6620,12 @@
      "n": 18,
      "avg_points": 1.78,
      "avg_speaks": 77.0
+    },
+    {
+     "name": "Adrián González Sánchez de la Rosa",
+     "n": 12,
+     "avg_points": 1.67,
+     "avg_speaks": 76.08
     },
     {
      "name": "Diego Gálvez López",
@@ -6474,12 +6646,6 @@
      "avg_speaks": 75.33
     },
     {
-     "name": "Adrián González Sánchez de la Rosa",
-     "n": 6,
-     "avg_points": 1.33,
-     "avg_speaks": 74.0
-    },
-    {
      "name": "Sergio Pérez Fernández",
      "n": 6,
      "avg_points": 1.5,
@@ -6492,10 +6658,10 @@
      "avg_speaks": 72.4
     }
    ],
-   "vs_field": 1.66,
+   "vs_field": 1.91,
    "clutch": {
-    "avg_last_round": 76.0,
-    "delta": 0.57
+    "avg_last_round": 76.09,
+    "delta": 0.4
    },
    "streak_top2": 5,
    "env_online": {
@@ -6504,12 +6670,12 @@
     "avg_points": null
    },
    "env_presencial": {
-    "n": 58,
-    "avg_speaks": 75.43,
-    "avg_points": 1.66
+    "n": 64,
+    "avg_speaks": 75.69,
+    "avg_points": 1.69
    },
-   "avg_room_rank": 3.69,
-   "room_best_count": 11,
+   "avg_room_rank": 3.59,
+   "room_best_count": 15,
    "chairs": [
     [
      "Horacio",
@@ -6535,12 +6701,12 @@
   },
   "adrian-gonzalez-sanchez-de-la-rosa": {
    "display": "Adrián González Sánchez de la Rosa",
-   "n_tournaments": 5,
-   "n_rounds": 28,
+   "n_tournaments": 6,
+   "n_rounds": 34,
    "n_elim_rounds": 0,
-   "last_date": "2026-10-30",
-   "n_tournaments_6m": 2,
-   "n_rounds_6m": 11,
+   "last_date": "2026-11-27",
+   "n_tournaments_6m": 3,
+   "n_rounds_6m": 17,
    "breaks": [
     {
      "t": "vbpub__vbpub",
@@ -6557,11 +6723,19 @@
      "novice": false,
      "reached": "Eliminatorias",
      "champion": false
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "novice": false,
+     "reached": "Semifinal",
+     "champion": false
     }
    ],
-   "n_breaks": 2,
+   "n_breaks": 3,
    "n_breaks_novice": 1,
-   "n_breaks_open": 1,
+   "n_breaks_open": 2,
    "tournaments": [
     {
      "slug": "aquinassroncalli2026__aquinasronacalli2026",
@@ -6597,6 +6771,13 @@
      "date": "2026-10-30",
      "online": false,
      "team": "UCM-COM LUCIA VADILLO"
+    },
+    {
+     "slug": "xiiitdammalaga__xiiitdam",
+     "name": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "team": "UCM-COM ligos"
     }
    ],
    "rows": [
@@ -7243,33 +7424,171 @@
      "chair": "Cristina Oñate",
      "venue": "Sala 05",
      "t_avg": 72.97
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 1",
+     "seq": 1,
+     "stage": "P",
+     "side": "og",
+     "points": 3,
+     "win": false,
+     "position": 1,
+     "score": 75.0,
+     "iron": false,
+     "room_rank": 2,
+     "motion": "EC implementaría el modelo inclusivo en lugar del modelo especial",
+     "topic": "educación",
+     "team": "UCM-COM ligos",
+     "mate": "Lucía Vadillo Martín",
+     "chair": "Mery \"Delaossa\" García 🌅",
+     "venue": "1.37 María Victoria Atencia",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 2",
+     "seq": 2,
+     "stage": "P",
+     "side": "cg",
+     "points": 3,
+     "win": false,
+     "position": 2,
+     "score": 79.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC, siendo Giants Gaming, priorizaría fuertemente la participación en videojuegos con modelo de franquicia en vez de modelos competitivos.",
+     "topic": "economía",
+     "team": "UCM-COM ligos",
+     "mate": "Lucía Vadillo Martín",
+     "chair": "Chelu",
+     "venue": "1.36 Isabel Oyarzábal",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 3",
+     "seq": 3,
+     "stage": "P",
+     "side": "oo",
+     "points": 0,
+     "win": false,
+     "position": 1,
+     "score": 77.0,
+     "iron": false,
+     "room_rank": 8,
+     "motion": "EC apoya la elección de Hernández de Cos por sobre Knot como presidente del BCE",
+     "topic": "rol / actor",
+     "team": "UCM-COM ligos",
+     "mate": "Lucía Vadillo Martín",
+     "chair": "Álvaro Mora Varela",
+     "venue": "0.01\tMaría Zambrano",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 4",
+     "seq": 4,
+     "stage": "P",
+     "side": "co",
+     "points": 3,
+     "win": false,
+     "position": 2,
+     "score": 77.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC se opone a la glorificación del turismo",
+     "topic": "otros",
+     "team": "UCM-COM ligos",
+     "mate": "Lucía Vadillo Martín",
+     "chair": "🧿Beatriz Tavares Rodríguez",
+     "venue": "0.09\tManuel Altolaguirre",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 5",
+     "seq": 5,
+     "stage": "P",
+     "side": "cg",
+     "points": 3,
+     "win": false,
+     "position": 2,
+     "score": 81.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC se opone a la política de Mano Dura en Colombia",
+     "topic": "economía",
+     "team": "UCM-COM ligos",
+     "mate": "Lucía Vadillo Martín",
+     "chair": "Andreu \"Please let me be PSOEd\" Garcia Raurell",
+     "venue": "0.06 Mercedes Formica",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 6",
+     "seq": 6,
+     "stage": "P",
+     "side": "co",
+     "points": 0,
+     "win": false,
+     "position": 2,
+     "score": 78.0,
+     "iron": false,
+     "room_rank": 6,
+     "motion": "EC lamenta el auge de la “conceptualización artística” en las artes visuales",
+     "topic": "religión",
+     "team": "UCM-COM ligos",
+     "mate": "Lucía Vadillo Martín",
+     "chair": "Álvaro Mora Varela",
+     "venue": "0.07\tVicente Espinel",
+     "t_avg": 73.88
     }
    ],
    "elim_rows": [],
-   "avg_speaks": 72.71,
-   "stdev": 4.6,
+   "avg_speaks": 73.62,
+   "stdev": 4.68,
    "best": {
-    "t": "bpeliasahuja2026__bpeliasahuja2026",
-    "tname": "BP Elías Ahúja 2026",
-    "date": "2026-10-30",
+    "t": "xiiitdammalaga__xiiitdam",
+    "tname": "XIII Torneo de Debate Académico de Málaga",
+    "date": "2026-11-27",
     "online": false,
-    "round": "Ronda 4",
-    "seq": 4,
+    "round": "Ronda 5",
+    "seq": 5,
     "stage": "P",
-    "side": "oo",
+    "side": "cg",
     "points": 3,
     "win": false,
-    "position": 1,
-    "score": 77.0,
+    "position": 2,
+    "score": 81.0,
     "iron": false,
-    "room_rank": 3,
-    "motion": "EC apoya el auge del gnosticismo moderno.",
-    "topic": "filosofía y ética",
-    "team": "UCM-COM LUCIA VADILLO",
-    "mate": "Diego Rubio",
-    "chair": "Mario de la Hoz",
-    "venue": "Sala 07",
-    "t_avg": 72.97
+    "room_rank": 1,
+    "motion": "EC se opone a la política de Mano Dura en Colombia",
+    "topic": "economía",
+    "team": "UCM-COM ligos",
+    "mate": "Lucía Vadillo Martín",
+    "chair": "Andreu \"Please let me be PSOEd\" Garcia Raurell",
+    "venue": "0.06 Mercedes Formica",
+    "t_avg": 73.88
    },
    "worst": {
     "t": "viibpregenta__viibplaregenta",
@@ -7294,56 +7613,56 @@
     "venue": "008",
     "t_avg": 73.83
    },
-   "avg_points": 1.64,
+   "avg_points": 1.71,
    "results_dist": {
-    "3": 7,
+    "3": 11,
     "2": 7,
     "1": 11,
-    "0": 3
+    "0": 5
    },
    "pos1": {
-    "n": 21,
-    "avg": 73.43
+    "n": 23,
+    "avg": 73.65
    },
    "pos2": {
-    "n": 7,
-    "avg": 70.57
+    "n": 11,
+    "avg": 73.55
    },
    "sides": {
     "og": {
      "label": "Alta Gobierno",
-     "n": 8,
-     "avg_points": 1.5,
-     "avg_speaks": 73.5,
-     "firsts": 1
+     "n": 9,
+     "avg_points": 1.67,
+     "avg_speaks": 73.67,
+     "firsts": 2
     },
     "oo": {
      "label": "Alta Oposición",
-     "n": 5,
-     "avg_points": 1.8,
-     "avg_speaks": 74.2,
+     "n": 6,
+     "avg_points": 1.5,
+     "avg_speaks": 74.67,
      "firsts": 2
     },
     "cg": {
      "label": "Baja Gobierno",
-     "n": 7,
-     "avg_points": 2,
-     "avg_speaks": 72.0,
-     "firsts": 3
+     "n": 9,
+     "avg_points": 2.22,
+     "avg_speaks": 73.78,
+     "firsts": 5
     },
     "co": {
      "label": "Baja Oposición",
-     "n": 8,
-     "avg_points": 1.38,
-     "avg_speaks": 71.62,
-     "firsts": 1
+     "n": 10,
+     "avg_points": 1.4,
+     "avg_speaks": 72.8,
+     "firsts": 2
     }
    },
    "topics": {
     "rol / actor": {
-     "n": 2,
-     "avg_points": 1.5,
-     "avg_speaks": 67.5
+     "n": 3,
+     "avg_points": 1,
+     "avg_speaks": 70.67
     },
     "filosofía y ética": {
      "n": 5,
@@ -7356,9 +7675,9 @@
      "avg_speaks": 74.0
     },
     "economía": {
-     "n": 5,
-     "avg_points": 1.8,
-     "avg_speaks": 74.0
+     "n": 7,
+     "avg_points": 2.14,
+     "avg_speaks": 75.71
     },
     "feminismo y género": {
      "n": 2,
@@ -7366,9 +7685,9 @@
      "avg_speaks": 75.5
     },
     "religión": {
-     "n": 3,
-     "avg_points": 1.33,
-     "avg_speaks": 66.0
+     "n": 4,
+     "avg_points": 1,
+     "avg_speaks": 69.0
     },
     "ciencia y tecnología": {
      "n": 3,
@@ -7376,9 +7695,9 @@
      "avg_speaks": 74.67
     },
     "otros": {
-     "n": 3,
-     "avg_points": 2,
-     "avg_speaks": 71.67
+     "n": 4,
+     "avg_points": 2.25,
+     "avg_speaks": 73.0
     },
     "psicología y salud mental": {
      "n": 1,
@@ -7389,6 +7708,11 @@
      "n": 2,
      "avg_points": 1,
      "avg_speaks": 74.0
+    },
+    "educación": {
+     "n": 1,
+     "avg_points": 3,
+     "avg_speaks": 75.0
     }
    },
    "evolution": [
@@ -7421,9 +7745,21 @@
      "tname": "BP Elías Ahúja 2026",
      "avg": 75.4,
      "n": 5
+    },
+    {
+     "date": "2026-11-27",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "avg": 77.83,
+     "n": 6
     }
    ],
    "mates": [
+    {
+     "name": "Lucía Vadillo Martín",
+     "n": 12,
+     "avg_points": 1.67,
+     "avg_speaks": 75.17
+    },
     {
      "name": "Nane Melikyan Torosyan",
      "n": 6,
@@ -7435,12 +7771,6 @@
      "n": 6,
      "avg_points": 1.5,
      "avg_speaks": 74.67
-    },
-    {
-     "name": "Lucía Vadillo Martín",
-     "n": 6,
-     "avg_points": 1.33,
-     "avg_speaks": 72.5
     },
     {
      "name": "Rim El Harrech",
@@ -7455,24 +7785,24 @@
      "avg_speaks": 75.4
     }
    ],
-   "vs_field": -0.33,
+   "vs_field": 0.43,
    "clutch": {
-    "avg_last_round": 68.6,
-    "delta": -4.11
+    "avg_last_round": 70.17,
+    "delta": -3.45
    },
-   "streak_top2": 3,
+   "streak_top2": 5,
    "env_online": {
     "n": 0,
     "avg_speaks": null,
     "avg_points": null
    },
    "env_presencial": {
-    "n": 28,
-    "avg_speaks": 72.71,
-    "avg_points": 1.64
+    "n": 34,
+    "avg_speaks": 73.62,
+    "avg_points": 1.71
    },
-   "avg_room_rank": 4.29,
-   "room_best_count": 3,
+   "avg_room_rank": 4.09,
+   "room_best_count": 6,
    "chairs": [
     [
      "Giza Fiorella Pavone",
@@ -13593,12 +13923,12 @@
   },
   "jose-tomas-sanchez-galan": {
    "display": "José Tomás Sánchez Galán",
-   "n_tournaments": 28,
-   "n_rounds": 160,
+   "n_tournaments": 29,
+   "n_rounds": 166,
    "n_elim_rounds": 0,
-   "last_date": "2026-11-13",
-   "n_tournaments_6m": 6,
-   "n_rounds_6m": 34,
+   "last_date": "2026-11-27",
+   "n_tournaments_6m": 7,
+   "n_rounds_6m": 40,
    "breaks": [
     {
      "t": "copaleonii__leondelsurii2025",
@@ -13647,11 +13977,19 @@
      "novice": false,
      "reached": "Final",
      "champion": false
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "novice": false,
+     "reached": "Semifinal",
+     "champion": false
     }
    ],
-   "n_breaks": 6,
+   "n_breaks": 7,
    "n_breaks_novice": 0,
-   "n_breaks_open": 6,
+   "n_breaks_open": 7,
    "tournaments": [
     {
      "slug": "bpgranada2023__bpgranada2023",
@@ -13848,6 +14186,13 @@
      "date": "2026-11-13",
      "online": false,
      "team": "UNED SS"
+    },
+    {
+     "slug": "xiiitdammalaga__xiiitdam",
+     "name": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "team": "¿Héroe o Villano?"
     }
    ],
    "rows": [
@@ -17530,11 +17875,149 @@
      "chair": "Pau Garcia",
      "venue": "D25",
      "t_avg": 73.85
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 1",
+     "seq": 1,
+     "stage": "P",
+     "side": "cg",
+     "points": 3,
+     "win": false,
+     "position": 2,
+     "score": 77.0,
+     "iron": false,
+     "room_rank": 2,
+     "motion": "EC implementaría el modelo inclusivo en lugar del modelo especial",
+     "topic": "educación",
+     "team": "¿Héroe o Villano?",
+     "mate": "Juanjo Solanes \"Jaka\"",
+     "chair": "Inmaculada Ibáñez Coca",
+     "venue": "1.40 Alfonso Canales",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 2",
+     "seq": 2,
+     "stage": "P",
+     "side": "co",
+     "points": 1,
+     "win": false,
+     "position": 2,
+     "score": 78.0,
+     "iron": false,
+     "room_rank": 4,
+     "motion": "EC, siendo Giants Gaming, priorizaría fuertemente la participación en videojuegos con modelo de franquicia en vez de modelos competitivos.",
+     "topic": "economía",
+     "team": "¿Héroe o Villano?",
+     "mate": "Juanjo Solanes \"Jaka\"",
+     "chair": "Chelu",
+     "venue": "1.36 Isabel Oyarzábal",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 3",
+     "seq": 3,
+     "stage": "P",
+     "side": "og",
+     "points": 3,
+     "win": false,
+     "position": 1,
+     "score": 78.0,
+     "iron": false,
+     "room_rank": 2,
+     "motion": "EC apoya la elección de Hernández de Cos por sobre Knot como presidente del BCE",
+     "topic": "rol / actor",
+     "team": "¿Héroe o Villano?",
+     "mate": "Juanjo Solanes \"Jaka\"",
+     "chair": "🍄Candela Rodríguez Vicente",
+     "venue": "0.04 Isabel Oyarzabal",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 4",
+     "seq": 4,
+     "stage": "P",
+     "side": "oo",
+     "points": 0,
+     "win": false,
+     "position": 2,
+     "score": 76.0,
+     "iron": false,
+     "room_rank": 4,
+     "motion": "EC se opone a la glorificación del turismo",
+     "topic": "otros",
+     "team": "¿Héroe o Villano?",
+     "mate": "Juanjo Solanes \"Jaka\"",
+     "chair": "🧿Beatriz Tavares Rodríguez",
+     "venue": "0.09\tManuel Altolaguirre",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 5",
+     "seq": 5,
+     "stage": "P",
+     "side": "og",
+     "points": 3,
+     "win": false,
+     "position": 1,
+     "score": 79.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC se opone a la política de Mano Dura en Colombia",
+     "topic": "economía",
+     "team": "¿Héroe o Villano?",
+     "mate": "Juanjo Solanes \"Jaka\"",
+     "chair": "🍄Candela Rodríguez Vicente",
+     "venue": "0.02\tVicente Aleixandre",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 6",
+     "seq": 6,
+     "stage": "P",
+     "side": "co",
+     "points": 3,
+     "win": false,
+     "position": 2,
+     "score": 80.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC lamenta el auge de la “conceptualización artística” en las artes visuales",
+     "topic": "religión",
+     "team": "¿Héroe o Villano?",
+     "mate": "Juanjo Solanes \"Jaka\"",
+     "chair": "Diego Núñez del Prado 💻",
+     "venue": "0.06 Mercedes Formica",
+     "t_avg": 73.88
     }
    ],
    "elim_rows": [],
-   "avg_speaks": 75.19,
-   "stdev": 3.9,
+   "avg_speaks": 75.29,
+   "stdev": 3.87,
    "best": {
     "t": "bpcomplu__vibpcomplu",
     "tname": "VI BP COMPLU",
@@ -17581,61 +18064,61 @@
     "venue": "1.10 - The Face",
     "t_avg": 73.35
    },
-   "avg_points": 1.62,
+   "avg_points": 1.64,
    "results_dist": {
-    "3": 45,
+    "3": 49,
     "2": 45,
-    "1": 34,
-    "0": 36
+    "1": 35,
+    "0": 37
    },
    "pos1": {
-    "n": 75,
-    "avg": 74.51
+    "n": 77,
+    "avg": 74.61
    },
    "pos2": {
-    "n": 85,
-    "avg": 75.79
+    "n": 89,
+    "avg": 75.88
    },
    "sides": {
     "og": {
      "label": "Alta Gobierno",
-     "n": 38,
-     "avg_points": 1.89,
-     "avg_speaks": 75.76,
-     "firsts": 13
+     "n": 40,
+     "avg_points": 1.95,
+     "avg_speaks": 75.9,
+     "firsts": 15
     },
     "oo": {
      "label": "Alta Oposición",
-     "n": 41,
-     "avg_points": 1.29,
-     "avg_speaks": 74.51,
+     "n": 42,
+     "avg_points": 1.26,
+     "avg_speaks": 74.55,
      "firsts": 8
     },
     "cg": {
      "label": "Baja Gobierno",
-     "n": 42,
-     "avg_points": 1.5,
-     "avg_speaks": 75.29,
-     "firsts": 7
+     "n": 43,
+     "avg_points": 1.53,
+     "avg_speaks": 75.33,
+     "firsts": 8
     },
     "co": {
      "label": "Baja Oposición",
-     "n": 39,
-     "avg_points": 1.82,
-     "avg_speaks": 75.23,
-     "firsts": 17
+     "n": 41,
+     "avg_points": 1.83,
+     "avg_speaks": 75.41,
+     "firsts": 18
     }
    },
    "topics": {
     "otros": {
-     "n": 22,
-     "avg_points": 1.41,
-     "avg_speaks": 74.77
+     "n": 23,
+     "avg_points": 1.35,
+     "avg_speaks": 74.83
     },
     "economía": {
-     "n": 34,
-     "avg_points": 1.47,
-     "avg_speaks": 75.15
+     "n": 36,
+     "avg_points": 1.5,
+     "avg_speaks": 75.33
     },
     "psicología y salud mental": {
      "n": 12,
@@ -17648,9 +18131,9 @@
      "avg_speaks": 73.0
     },
     "religión": {
-     "n": 16,
-     "avg_points": 1.94,
-     "avg_speaks": 76.56
+     "n": 17,
+     "avg_points": 2,
+     "avg_speaks": 76.76
     },
     "política nacional": {
      "n": 13,
@@ -17668,9 +18151,9 @@
      "avg_speaks": 74.67
     },
     "rol / actor": {
-     "n": 11,
-     "avg_points": 1.91,
-     "avg_speaks": 74.91
+     "n": 12,
+     "avg_points": 2,
+     "avg_speaks": 75.17
     },
     "medios y cultura": {
      "n": 3,
@@ -17688,9 +18171,9 @@
      "avg_speaks": 73.0
     },
     "educación": {
-     "n": 4,
-     "avg_points": 1.75,
-     "avg_speaks": 76.5
+     "n": 5,
+     "avg_points": 2,
+     "avg_speaks": 76.6
     }
    },
    "evolution": [
@@ -17861,6 +18344,12 @@
      "tname": "XII BP URJC",
      "avg": 77.0,
      "n": 6
+    },
+    {
+     "date": "2026-11-27",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "avg": 78.0,
+     "n": 6
     }
    ],
    "mates": [
@@ -17961,6 +18450,12 @@
      "avg_speaks": 77.0
     },
     {
+     "name": "Juanjo Solanes \"Jaka\"",
+     "n": 6,
+     "avg_points": 2.17,
+     "avg_speaks": 78.0
+    },
+    {
      "name": "Manuel Jimenez Arias",
      "n": 5,
      "avg_points": 2,
@@ -17991,10 +18486,10 @@
      "avg_speaks": 77.8
     }
    ],
-   "vs_field": 1.13,
+   "vs_field": 1.24,
    "clutch": {
-    "avg_last_round": 75.29,
-    "delta": 0.1
+    "avg_last_round": 75.45,
+    "delta": 0.16
    },
    "streak_top2": 8,
    "env_online": {
@@ -18003,12 +18498,12 @@
     "avg_points": 1.76
    },
    "env_presencial": {
-    "n": 135,
-    "avg_speaks": 75.01,
-    "avg_points": 1.59
+    "n": 141,
+    "avg_speaks": 75.13,
+    "avg_points": 1.62
    },
-   "avg_room_rank": 3.89,
-   "room_best_count": 29,
+   "avg_room_rank": 3.84,
+   "room_best_count": 31,
    "chairs": [
     [
      "Fabian Miulescu 🕶️",
@@ -66324,12 +66819,12 @@
   },
   "carmen-alonso-palomo": {
    "display": "Carmen Alonso Palomo",
-   "n_tournaments": 14,
-   "n_rounds": 78,
+   "n_tournaments": 15,
+   "n_rounds": 84,
    "n_elim_rounds": 0,
-   "last_date": "2026-10-23",
-   "n_tournaments_6m": 1,
-   "n_rounds_6m": 6,
+   "last_date": "2026-11-27",
+   "n_tournaments_6m": 2,
+   "n_rounds_6m": 12,
    "breaks": [
     {
      "t": "bpuam2023__bpuam2023",
@@ -66370,11 +66865,19 @@
      "novice": false,
      "reached": "Semifinal",
      "champion": false
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "novice": false,
+     "reached": "Final",
+     "champion": false
     }
    ],
-   "n_breaks": 5,
+   "n_breaks": 6,
    "n_breaks_novice": 2,
-   "n_breaks_open": 3,
+   "n_breaks_open": 4,
    "tournaments": [
     {
      "slug": "bpuam2023__bpuam2023",
@@ -66473,6 +66976,13 @@
      "date": "2026-10-23",
      "online": false,
      "team": "UCM-COM PELIRROJAS"
+    },
+    {
+     "slug": "xiiitdammalaga__xiiitdam",
+     "name": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "team": "UCM-COM Sebo"
     }
    ],
    "rows": [
@@ -68269,11 +68779,149 @@
      "chair": "Pedro Tomás",
      "venue": "Sala 9",
      "t_avg": 74.3
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 1",
+     "seq": 1,
+     "stage": "P",
+     "side": "og",
+     "points": 3,
+     "win": false,
+     "position": 2,
+     "score": 77.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC implementaría el modelo inclusivo en lugar del modelo especial",
+     "topic": "educación",
+     "team": "UCM-COM Sebo",
+     "mate": "Diego Gálvez López",
+     "chair": "Luis Felipe García",
+     "venue": "1.41 Manuel Altolaguirre",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 2",
+     "seq": 2,
+     "stage": "P",
+     "side": "co",
+     "points": 2,
+     "win": false,
+     "position": 2,
+     "score": 79.0,
+     "iron": false,
+     "room_rank": 4,
+     "motion": "EC, siendo Giants Gaming, priorizaría fuertemente la participación en videojuegos con modelo de franquicia en vez de modelos competitivos.",
+     "topic": "economía",
+     "team": "UCM-COM Sebo",
+     "mate": "Diego Gálvez López",
+     "chair": "🧿Beatriz Tavares Rodríguez",
+     "venue": "0.23 Vicente Aleixandre",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 3",
+     "seq": 3,
+     "stage": "P",
+     "side": "oo",
+     "points": 2,
+     "win": false,
+     "position": 2,
+     "score": 79.0,
+     "iron": false,
+     "room_rank": 4,
+     "motion": "EC apoya la elección de Hernández de Cos por sobre Knot como presidente del BCE",
+     "topic": "rol / actor",
+     "team": "UCM-COM Sebo",
+     "mate": "Diego Gálvez López",
+     "chair": "Chelu",
+     "venue": "0.02\tVicente Aleixandre",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 4",
+     "seq": 4,
+     "stage": "P",
+     "side": "cg",
+     "points": 1,
+     "win": false,
+     "position": 2,
+     "score": 77.0,
+     "iron": false,
+     "room_rank": 6,
+     "motion": "EC se opone a la glorificación del turismo",
+     "topic": "otros",
+     "team": "UCM-COM Sebo",
+     "mate": "Diego Gálvez López",
+     "chair": "Luis Felipe García",
+     "venue": "0.05\tMaría Victoria Atencia",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 5",
+     "seq": 5,
+     "stage": "P",
+     "side": "cg",
+     "points": 3,
+     "win": false,
+     "position": 2,
+     "score": 78.0,
+     "iron": false,
+     "room_rank": 2,
+     "motion": "EC se opone a la política de Mano Dura en Colombia",
+     "topic": "economía",
+     "team": "UCM-COM Sebo",
+     "mate": "Diego Gálvez López",
+     "chair": "Luis Felipe García",
+     "venue": "0.03 Emilio Prados",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 6",
+     "seq": 6,
+     "stage": "P",
+     "side": "og",
+     "points": 1,
+     "win": false,
+     "position": 2,
+     "score": 78.0,
+     "iron": false,
+     "room_rank": 6,
+     "motion": "EC lamenta el auge de la “conceptualización artística” en las artes visuales",
+     "topic": "religión",
+     "team": "UCM-COM Sebo",
+     "mate": "Diego Gálvez López",
+     "chair": "Álvaro Mora Varela",
+     "venue": "0.07\tVicente Espinel",
+     "t_avg": 73.88
     }
    ],
    "elim_rows": [],
-   "avg_speaks": 74.78,
-   "stdev": 3.48,
+   "avg_speaks": 75.01,
+   "stdev": 3.47,
    "best": {
     "t": "viibpregenta__viibplaregenta",
     "tname": "VII BP La Regenta",
@@ -68320,11 +68968,11 @@
     "venue": "PALAU DE LA MÚSICA",
     "t_avg": 70.58
    },
-   "avg_points": 1.62,
+   "avg_points": 1.64,
    "results_dist": {
-    "3": 23,
-    "2": 19,
-    "1": 19,
+    "3": 25,
+    "2": 21,
+    "1": 21,
     "0": 17
    },
    "pos1": {
@@ -68332,36 +68980,36 @@
     "avg": 75.12
    },
    "pos2": {
-    "n": 61,
-    "avg": 74.69
+    "n": 67,
+    "avg": 74.99
    },
    "sides": {
     "og": {
      "label": "Alta Gobierno",
-     "n": 19,
-     "avg_points": 1.47,
-     "avg_speaks": 74.53,
-     "firsts": 4
+     "n": 21,
+     "avg_points": 1.52,
+     "avg_speaks": 74.81,
+     "firsts": 5
     },
     "oo": {
      "label": "Alta Oposición",
-     "n": 20,
-     "avg_points": 2.2,
-     "avg_speaks": 75.15,
+     "n": 21,
+     "avg_points": 2.19,
+     "avg_speaks": 75.33,
      "firsts": 10
     },
     "cg": {
      "label": "Baja Gobierno",
-     "n": 21,
-     "avg_points": 1.43,
-     "avg_speaks": 73.86,
-     "firsts": 6
+     "n": 23,
+     "avg_points": 1.48,
+     "avg_speaks": 74.17,
+     "firsts": 7
     },
     "co": {
      "label": "Baja Oposición",
-     "n": 18,
-     "avg_points": 1.33,
-     "avg_speaks": 75.72,
+     "n": 19,
+     "avg_points": 1.37,
+     "avg_speaks": 75.89,
      "firsts": 3
     }
    },
@@ -68372,9 +69020,9 @@
      "avg_speaks": 74.4
     },
     "otros": {
-     "n": 8,
-     "avg_points": 2,
-     "avg_speaks": 73.62
+     "n": 9,
+     "avg_points": 1.89,
+     "avg_speaks": 74.0
     },
     "psicología y salud mental": {
      "n": 3,
@@ -68382,9 +69030,9 @@
      "avg_speaks": 73.33
     },
     "economía": {
-     "n": 18,
-     "avg_points": 1.89,
-     "avg_speaks": 74.11
+     "n": 20,
+     "avg_points": 1.95,
+     "avg_speaks": 74.55
     },
     "feminismo y género": {
      "n": 5,
@@ -68402,19 +69050,19 @@
      "avg_speaks": 68.0
     },
     "religión": {
-     "n": 7,
-     "avg_points": 2,
-     "avg_speaks": 75.86
+     "n": 8,
+     "avg_points": 1.88,
+     "avg_speaks": 76.12
     },
     "educación": {
-     "n": 3,
-     "avg_points": 2,
-     "avg_speaks": 73.33
+     "n": 4,
+     "avg_points": 2.25,
+     "avg_speaks": 74.25
     },
     "rol / actor": {
-     "n": 3,
-     "avg_points": 0.33,
-     "avg_speaks": 74.33
+     "n": 4,
+     "avg_points": 0.75,
+     "avg_speaks": 75.5
     },
     "filosofía y ética": {
      "n": 11,
@@ -68511,14 +69159,20 @@
      "tname": "XI BP UAM",
      "avg": 77.33,
      "n": 6
+    },
+    {
+     "date": "2026-11-27",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "avg": 78.0,
+     "n": 6
     }
    ],
    "mates": [
     {
      "name": "Diego Gálvez López",
-     "n": 21,
-     "avg_points": 1.86,
-     "avg_speaks": 76.29
+     "n": 27,
+     "avg_points": 1.89,
+     "avg_speaks": 76.67
     },
     {
      "name": "Lara Ruiz Fernández",
@@ -68575,25 +69229,29 @@
      "avg_speaks": 71.25
     }
    ],
-   "vs_field": 1.08,
+   "vs_field": 1.3,
    "clutch": {
-    "avg_last_round": 74.64,
+    "avg_last_round": 74.87,
     "delta": -0.14
    },
-   "streak_top2": 4,
+   "streak_top2": 5,
    "env_online": {
     "n": 0,
     "avg_speaks": null,
     "avg_points": null
    },
    "env_presencial": {
-    "n": 78,
-    "avg_speaks": 74.78,
-    "avg_points": 1.62
+    "n": 84,
+    "avg_speaks": 75.01,
+    "avg_points": 1.64
    },
-   "avg_room_rank": 3.69,
-   "room_best_count": 17,
+   "avg_room_rank": 3.7,
+   "room_best_count": 18,
    "chairs": [
+    [
+     "Luis Felipe García",
+     4
+    ],
     [
      "Juanjo García",
      3
@@ -68608,10 +69266,6 @@
     ],
     [
      "Jackie Lolita \"Mado\"",
-     2
-    ],
-    [
-     "Daniela Martuccelli 🌞",
      2
     ]
    ]
@@ -79065,12 +79719,12 @@
   },
   "diego-galvez-lopez": {
    "display": "Diego Gálvez López",
-   "n_tournaments": 22,
-   "n_rounds": 122,
+   "n_tournaments": 23,
+   "n_rounds": 128,
    "n_elim_rounds": 0,
-   "last_date": "2026-06-12",
-   "n_tournaments_6m": 0,
-   "n_rounds_6m": 0,
+   "last_date": "2026-11-27",
+   "n_tournaments_6m": 1,
+   "n_rounds_6m": 6,
    "breaks": [
     {
      "t": "bpuam2023__bpuam2023",
@@ -79167,11 +79821,19 @@
      "novice": false,
      "reached": "Semifinal",
      "champion": false
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "novice": false,
+     "reached": "Final",
+     "champion": false
     }
    ],
-   "n_breaks": 12,
+   "n_breaks": 13,
    "n_breaks_novice": 3,
-   "n_breaks_open": 9,
+   "n_breaks_open": 10,
    "tournaments": [
     {
      "slug": "bpuam2023__bpuam2023",
@@ -79326,6 +79988,13 @@
      "date": "2026-06-12",
      "online": false,
      "team": "UCM-COM"
+    },
+    {
+     "slug": "xiiitdammalaga__xiiitdam",
+     "name": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "team": "UCM-COM Sebo"
     }
    ],
    "rows": [
@@ -82134,11 +82803,149 @@
      "chair": "Antonyo Saezo Marinov",
      "venue": "Asturias Patri querida",
      "t_avg": 74.78
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 1",
+     "seq": 1,
+     "stage": "P",
+     "side": "og",
+     "points": 3,
+     "win": false,
+     "position": 1,
+     "score": 77.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC implementaría el modelo inclusivo en lugar del modelo especial",
+     "topic": "educación",
+     "team": "UCM-COM Sebo",
+     "mate": "Carmen Alonso Palomo",
+     "chair": "Luis Felipe García",
+     "venue": "1.41 Manuel Altolaguirre",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 2",
+     "seq": 2,
+     "stage": "P",
+     "side": "co",
+     "points": 2,
+     "win": false,
+     "position": 1,
+     "score": 80.0,
+     "iron": false,
+     "room_rank": 2,
+     "motion": "EC, siendo Giants Gaming, priorizaría fuertemente la participación en videojuegos con modelo de franquicia en vez de modelos competitivos.",
+     "topic": "economía",
+     "team": "UCM-COM Sebo",
+     "mate": "Carmen Alonso Palomo",
+     "chair": "🧿Beatriz Tavares Rodríguez",
+     "venue": "0.23 Vicente Aleixandre",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 3",
+     "seq": 3,
+     "stage": "P",
+     "side": "oo",
+     "points": 2,
+     "win": false,
+     "position": 1,
+     "score": 80.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC apoya la elección de Hernández de Cos por sobre Knot como presidente del BCE",
+     "topic": "rol / actor",
+     "team": "UCM-COM Sebo",
+     "mate": "Carmen Alonso Palomo",
+     "chair": "Chelu",
+     "venue": "0.02\tVicente Aleixandre",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 4",
+     "seq": 4,
+     "stage": "P",
+     "side": "cg",
+     "points": 1,
+     "win": false,
+     "position": 1,
+     "score": 78.0,
+     "iron": false,
+     "room_rank": 3,
+     "motion": "EC se opone a la glorificación del turismo",
+     "topic": "otros",
+     "team": "UCM-COM Sebo",
+     "mate": "Carmen Alonso Palomo",
+     "chair": "Luis Felipe García",
+     "venue": "0.05\tMaría Victoria Atencia",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 5",
+     "seq": 5,
+     "stage": "P",
+     "side": "cg",
+     "points": 3,
+     "win": false,
+     "position": 1,
+     "score": 81.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC se opone a la política de Mano Dura en Colombia",
+     "topic": "economía",
+     "team": "UCM-COM Sebo",
+     "mate": "Carmen Alonso Palomo",
+     "chair": "Luis Felipe García",
+     "venue": "0.03 Emilio Prados",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 6",
+     "seq": 6,
+     "stage": "P",
+     "side": "og",
+     "points": 1,
+     "win": false,
+     "position": 1,
+     "score": 79.0,
+     "iron": false,
+     "room_rank": 4,
+     "motion": "EC lamenta el auge de la “conceptualización artística” en las artes visuales",
+     "topic": "religión",
+     "team": "UCM-COM Sebo",
+     "mate": "Carmen Alonso Palomo",
+     "chair": "Álvaro Mora Varela",
+     "venue": "0.07\tVicente Espinel",
+     "t_avg": 73.88
     }
    ],
    "elim_rows": [],
-   "avg_speaks": 76.45,
-   "stdev": 2.37,
+   "avg_speaks": 76.58,
+   "stdev": 2.4,
    "best": {
     "t": "viibpregenta__viibplaregenta",
     "tname": "VII BP La Regenta",
@@ -82187,14 +82994,14 @@
    },
    "avg_points": 1.8,
    "results_dist": {
-    "3": 37,
-    "2": 36,
-    "1": 36,
+    "3": 39,
+    "2": 38,
+    "1": 38,
     "0": 13
    },
    "pos1": {
-    "n": 114,
-    "avg": 76.49
+    "n": 120,
+    "avg": 76.62
    },
    "pos2": {
     "n": 8,
@@ -82203,30 +83010,30 @@
    "sides": {
     "og": {
      "label": "Alta Gobierno",
-     "n": 30,
-     "avg_points": 1.8,
-     "avg_speaks": 76.17,
-     "firsts": 10
+     "n": 32,
+     "avg_points": 1.81,
+     "avg_speaks": 76.28,
+     "firsts": 11
     },
     "oo": {
      "label": "Alta Oposición",
-     "n": 27,
+     "n": 28,
      "avg_points": 2.11,
-     "avg_speaks": 77.04,
+     "avg_speaks": 77.14,
      "firsts": 11
     },
     "cg": {
      "label": "Baja Gobierno",
-     "n": 34,
-     "avg_points": 1.65,
-     "avg_speaks": 75.97,
-     "firsts": 7
+     "n": 36,
+     "avg_points": 1.67,
+     "avg_speaks": 76.17,
+     "firsts": 8
     },
     "co": {
      "label": "Baja Oposición",
-     "n": 31,
-     "avg_points": 1.68,
-     "avg_speaks": 76.74,
+     "n": 32,
+     "avg_points": 1.69,
+     "avg_speaks": 76.84,
      "firsts": 9
     }
    },
@@ -82237,9 +83044,9 @@
      "avg_speaks": 75.73
     },
     "otros": {
-     "n": 20,
-     "avg_points": 1.8,
-     "avg_speaks": 76.4
+     "n": 21,
+     "avg_points": 1.76,
+     "avg_speaks": 76.48
     },
     "psicología y salud mental": {
      "n": 7,
@@ -82247,9 +83054,9 @@
      "avg_speaks": 75.57
     },
     "economía": {
-     "n": 21,
-     "avg_points": 1.9,
-     "avg_speaks": 76.1
+     "n": 23,
+     "avg_points": 1.96,
+     "avg_speaks": 76.48
     },
     "feminismo y género": {
      "n": 10,
@@ -82262,19 +83069,19 @@
      "avg_speaks": 76.2
     },
     "rol / actor": {
-     "n": 6,
+     "n": 7,
      "avg_points": 2,
-     "avg_speaks": 77.33
+     "avg_speaks": 77.71
     },
     "educación": {
-     "n": 6,
-     "avg_points": 1.5,
-     "avg_speaks": 76.5
+     "n": 7,
+     "avg_points": 1.71,
+     "avg_speaks": 76.57
     },
     "religión": {
-     "n": 9,
-     "avg_points": 1.22,
-     "avg_speaks": 76.0
+     "n": 10,
+     "avg_points": 1.2,
+     "avg_speaks": 76.3
     },
     "filosofía y ética": {
      "n": 18,
@@ -82429,14 +83236,20 @@
      "tname": "V BP SEPI",
      "avg": 77.4,
      "n": 5
+    },
+    {
+     "date": "2026-11-27",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "avg": 79.17,
+     "n": 6
     }
    ],
    "mates": [
     {
      "name": "Carmen Alonso Palomo",
-     "n": 21,
-     "avg_points": 1.86,
-     "avg_speaks": 76.24
+     "n": 27,
+     "avg_points": 1.89,
+     "avg_speaks": 76.89
     },
     {
      "name": "Francisco Javier Navarro Díaz",
@@ -82541,10 +83354,10 @@
      "avg_speaks": 76.33
     }
    ],
-   "vs_field": 2.24,
+   "vs_field": 2.38,
    "clutch": {
-    "avg_last_round": 76.45,
-    "delta": 0.0
+    "avg_last_round": 76.57,
+    "delta": -0.01
    },
    "streak_top2": 7,
    "env_online": {
@@ -82553,12 +83366,12 @@
     "avg_points": 1.78
    },
    "env_presencial": {
-    "n": 113,
-    "avg_speaks": 76.53,
-    "avg_points": 1.8
+    "n": 119,
+    "avg_speaks": 76.66,
+    "avg_points": 1.81
    },
-   "avg_room_rank": 3.38,
-   "room_best_count": 32,
+   "avg_room_rank": 3.31,
+   "room_best_count": 35,
    "chairs": [
     [
      "Antonio Sáez Marín",
@@ -82569,15 +83382,15 @@
      3
     ],
     [
+     "Álvaro Mora Varela",
+     3
+    ],
+    [
      "Mario de la Hoz Guerrero",
      3
     ],
     [
      "Mario de la Hoz",
-     3
-    ],
-    [
-     "Iván Rico González",
      3
     ]
    ]
@@ -104022,12 +104835,12 @@
   },
   "diego-garcia-gonzalez": {
    "display": "Diego García González",
-   "n_tournaments": 22,
-   "n_rounds": 125,
+   "n_tournaments": 23,
+   "n_rounds": 131,
    "n_elim_rounds": 0,
-   "last_date": "2026-10-02",
-   "n_tournaments_6m": 3,
-   "n_rounds_6m": 21,
+   "last_date": "2026-11-27",
+   "n_tournaments_6m": 4,
+   "n_rounds_6m": 27,
    "breaks": [
     {
      "t": "ucabdebate__vcab",
@@ -104235,6 +105048,13 @@
      "date": "2026-10-02",
      "online": false,
      "team": "ADUMA 2"
+    },
+    {
+     "slug": "xiiitdammalaga__xiiitdam",
+     "name": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "team": "lowkey Adumarreta"
     }
    ],
    "rows": [
@@ -107112,11 +107932,149 @@
      "chair": "Cristina Pedraza Alabarce",
      "venue": "Aula 6 (Cent)",
      "t_avg": 74.17
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 1",
+     "seq": 1,
+     "stage": "P",
+     "side": "oo",
+     "points": 2,
+     "win": false,
+     "position": 2,
+     "score": 76.0,
+     "iron": false,
+     "room_rank": 2,
+     "motion": "EC implementaría el modelo inclusivo en lugar del modelo especial",
+     "topic": "educación",
+     "team": "lowkey Adumarreta",
+     "mate": "Itsasne Odriozola",
+     "chair": "Rafael Ordóñez Peña",
+     "venue": "0.25 Emilio Prados",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 2",
+     "seq": 2,
+     "stage": "P",
+     "side": "cg",
+     "points": 1,
+     "win": false,
+     "position": 2,
+     "score": 76.0,
+     "iron": false,
+     "room_rank": 5,
+     "motion": "EC, siendo Giants Gaming, priorizaría fuertemente la participación en videojuegos con modelo de franquicia en vez de modelos competitivos.",
+     "topic": "economía",
+     "team": "lowkey Adumarreta",
+     "mate": "Itsasne Odriozola",
+     "chair": "💰Fernanda \"Mercadona\" Roig",
+     "venue": "0.25 Emilio Prados",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 3",
+     "seq": 3,
+     "stage": "P",
+     "side": "og",
+     "points": 2,
+     "win": false,
+     "position": 2,
+     "score": 74.0,
+     "iron": false,
+     "room_rank": 2,
+     "motion": "EC apoya la elección de Hernández de Cos por sobre Knot como presidente del BCE",
+     "topic": "rol / actor",
+     "team": "lowkey Adumarreta",
+     "mate": "Itsasne Odriozola",
+     "chair": "🧿Beatriz Tavares Rodríguez",
+     "venue": "0.06 Mercedes Formica",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 4",
+     "seq": 4,
+     "stage": "P",
+     "side": "co",
+     "points": 1,
+     "win": false,
+     "position": 2,
+     "score": 76.0,
+     "iron": false,
+     "room_rank": 5,
+     "motion": "EC se opone a la glorificación del turismo",
+     "topic": "otros",
+     "team": "lowkey Adumarreta",
+     "mate": "Itsasne Odriozola",
+     "chair": "💰Fernanda \"Mercadona\" Roig",
+     "venue": "0.01\tMaría Zambrano",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 5",
+     "seq": 5,
+     "stage": "P",
+     "side": "cg",
+     "points": 3,
+     "win": false,
+     "position": 1,
+     "score": 80.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC se opone a la política de Mano Dura en Colombia",
+     "topic": "economía",
+     "team": "lowkey Adumarreta",
+     "mate": "Itsasne Odriozola",
+     "chair": "💰Fernanda \"Mercadona\" Roig",
+     "venue": "0.01\tMaría Zambrano",
+     "t_avg": 73.88
+    },
+    {
+     "t": "xiiitdammalaga__xiiitdam",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "date": "2026-11-27",
+     "online": false,
+     "round": "Ronda 6",
+     "seq": 6,
+     "stage": "P",
+     "side": "oo",
+     "points": 2,
+     "win": false,
+     "position": 2,
+     "score": 79.0,
+     "iron": false,
+     "room_rank": 1,
+     "motion": "EC lamenta el auge de la “conceptualización artística” en las artes visuales",
+     "topic": "religión",
+     "team": "lowkey Adumarreta",
+     "mate": "Itsasne Odriozola",
+     "chair": "Mery \"Delaossa\" García 🌅",
+     "venue": "0.08\tAlfonso Canales",
+     "t_avg": 73.88
     }
    ],
    "elim_rows": [],
-   "avg_speaks": 75.5,
-   "stdev": 3.03,
+   "avg_speaks": 75.56,
+   "stdev": 3.0,
    "best": {
     "t": "cmude2025__open",
     "tname": "Campeonato Mundial Universitario de Debate en Español 2025",
@@ -107163,61 +108121,61 @@
     "venue": "Sala 4",
     "t_avg": 70.73
    },
-   "avg_points": 1.58,
+   "avg_points": 1.6,
    "results_dist": {
-    "3": 32,
-    "2": 33,
-    "1": 36,
+    "3": 33,
+    "2": 36,
+    "1": 38,
     "0": 24
    },
    "pos1": {
-    "n": 31,
-    "avg": 74.77
+    "n": 32,
+    "avg": 74.94
    },
    "pos2": {
-    "n": 94,
-    "avg": 75.74
+    "n": 99,
+    "avg": 75.77
    },
    "sides": {
     "og": {
      "label": "Alta Gobierno",
-     "n": 28,
-     "avg_points": 1.25,
-     "avg_speaks": 74.96,
+     "n": 29,
+     "avg_points": 1.28,
+     "avg_speaks": 74.93,
      "firsts": 5
     },
     "oo": {
      "label": "Alta Oposición",
-     "n": 29,
+     "n": 31,
      "avg_points": 2,
-     "avg_speaks": 75.93,
+     "avg_speaks": 76.03,
      "firsts": 11
     },
     "cg": {
      "label": "Baja Gobierno",
-     "n": 32,
-     "avg_points": 1.5,
-     "avg_speaks": 74.88,
-     "firsts": 7
+     "n": 34,
+     "avg_points": 1.53,
+     "avg_speaks": 75.06,
+     "firsts": 8
     },
     "co": {
      "label": "Baja Oposición",
-     "n": 36,
-     "avg_points": 1.58,
+     "n": 37,
+     "avg_points": 1.57,
      "avg_speaks": 76.14,
      "firsts": 9
     }
    },
    "topics": {
     "otros": {
-     "n": 20,
-     "avg_points": 1.45,
-     "avg_speaks": 75.25
+     "n": 21,
+     "avg_points": 1.43,
+     "avg_speaks": 75.29
     },
     "economía": {
-     "n": 24,
-     "avg_points": 1.75,
-     "avg_speaks": 75.96
+     "n": 26,
+     "avg_points": 1.77,
+     "avg_speaks": 76.12
     },
     "psicología y salud mental": {
      "n": 10,
@@ -107235,9 +108193,9 @@
      "avg_speaks": 74.9
     },
     "religión": {
-     "n": 17,
-     "avg_points": 1.29,
-     "avg_speaks": 75.18
+     "n": 18,
+     "avg_points": 1.33,
+     "avg_speaks": 75.39
     },
     "filosofía y ética": {
      "n": 10,
@@ -107250,14 +108208,14 @@
      "avg_speaks": 75.78
     },
     "educación": {
-     "n": 4,
-     "avg_points": 1.75,
-     "avg_speaks": 75.0
+     "n": 5,
+     "avg_points": 1.8,
+     "avg_speaks": 75.2
     },
     "rol / actor": {
-     "n": 6,
-     "avg_points": 1.5,
-     "avg_speaks": 74.83
+     "n": 7,
+     "avg_points": 1.57,
+     "avg_speaks": 74.71
     },
     "medios y cultura": {
      "n": 3,
@@ -107402,6 +108360,12 @@
      "tname": "V BP Ciudad de Granada",
      "avg": 75.17,
      "n": 6
+    },
+    {
+     "date": "2026-11-27",
+     "tname": "XIII Torneo de Debate Académico de Málaga",
+     "avg": 76.83,
+     "n": 6
     }
    ],
    "mates": [
@@ -107472,6 +108436,12 @@
      "avg_speaks": 75.17
     },
     {
+     "name": "Itsasne Odriozola",
+     "n": 6,
+     "avg_points": 1.83,
+     "avg_speaks": 76.83
+    },
+    {
      "name": "Ari Varela",
      "n": 5,
      "avg_points": 2,
@@ -107508,10 +108478,10 @@
      "avg_speaks": 78.0
     }
    ],
-   "vs_field": 1.18,
+   "vs_field": 1.26,
    "clutch": {
-    "avg_last_round": 75.32,
-    "delta": -0.18
+    "avg_last_round": 75.48,
+    "delta": -0.08
    },
    "streak_top2": 5,
    "env_online": {
@@ -107520,12 +108490,12 @@
     "avg_points": 1.56
    },
    "env_presencial": {
-    "n": 93,
-    "avg_speaks": 75.31,
-    "avg_points": 1.59
+    "n": 99,
+    "avg_speaks": 75.4,
+    "avg_points": 1.61
    },
-   "avg_room_rank": 3.92,
-   "room_best_count": 25,
+   "avg_room_rank": 3.86,
+   "room_best_count": 27,
    "chairs": [
     [
      "Adrián Duque",
@@ -107544,8 +108514,8 @@
      3
     ],
     [
-     "Fernanda Roig",
-     2
+     "💰Fernanda \"Mercadona\" Roig",
+     3
     ]
    ]
   },

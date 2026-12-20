@@ -468,5 +468,14 @@
     "name": "Categoría Discursos - CMUDECRAFT x Torneo de Navidad 2026"
    }
   ]
+ },
+ {
+  "base": "https://xiiitdammalaga.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "xiiitdam",
+    "name": "XIII Torneo de Debate Académico de Málaga"
+   }
+  ]
  }
 ]
