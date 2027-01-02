@@ -1,41 +1,5 @@
 [
  {
-  "base": "https://bpcomplu.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "vibpcomplu",
-    "name": "VI BP Complu (UCM)"
-   }
-  ]
- },
- {
-  "base": "https://iiibpcomplu.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "iiibpcomplu",
-    "name": "III BP Complu (UCM)"
-   }
-  ]
- },
- {
-  "base": "https://ivbpcomplu.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "ivbpcomplu",
-    "name": "IV BP Complu (UCM)"
-   }
-  ]
- },
- {
-  "base": "https://vbpcomplu.calicotab.com",
-  "tournaments": [
-   {
-    "slug": "vbpcomplu",
-    "name": "V BP Complu (UCM)"
-   }
-  ]
- },
- {
   "base": "https://vibpsalamanca.calicotab.com",
   "tournaments": [
    {
@@ -430,6 +394,42 @@
   ]
  },
  {
+  "base": "https://bpcomplu.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "vibpcomplu",
+    "name": "VI BP Complu (UCM)"
+   }
+  ]
+ },
+ {
+  "base": "https://iiibpcomplu.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "iiibpcomplu",
+    "name": "III BP Complu (UCM)"
+   }
+  ]
+ },
+ {
+  "base": "https://ivbpcomplu.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "ivbpcomplu",
+    "name": "IV BP Complu (UCM)"
+   }
+  ]
+ },
+ {
+  "base": "https://vbpcomplu.calicotab.com",
+  "tournaments": [
+   {
+    "slug": "vbpcomplu",
+    "name": "V BP Complu (UCM)"
+   }
+  ]
+ },
+ {
   "base": "https://tndelpde.calicotab.com",
   "tournaments": [
    {
@@ -625,7 +625,7 @@
    },
    {
     "slug": "masterscmude22",
-    "name": "Competencia de Masters del Campeonato Mundial de Debate Universitario en Español 2022"
+    "name": "CMUDE 2022 Masters"
    }
   ]
  },
@@ -634,7 +634,7 @@
   "tournaments": [
    {
     "slug": "cmude2023",
-    "name": "Campeonato Mundial Universitario de Debate en Español - Panamá 2023"
+    "name": "CMUDE Panamá 2023"
    }
   ]
  },
@@ -643,15 +643,15 @@
   "tournaments": [
    {
     "slug": "open",
-    "name": "Campeonato Mundial Universitario de Debate en Español 2025"
+    "name": "CMUDE 2025"
    },
    {
     "slug": "masters",
-    "name": "Competencia de Masters 2025"
+    "name": "CMUDE 2025 Masters"
    },
    {
     "slug": "discursos",
-    "name": "Competencia de Discursos 2025"
+    "name": "CMUDE 2025 Discursos"
    }
   ]
  },
